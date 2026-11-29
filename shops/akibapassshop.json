@@ -135494,7 +135494,6 @@
       "product_type": "",
       "tags": [
         "Anime",
-        "Flow:ArtikelstatusAktiv",
         "Isekai",
         "KSM Anime",
         "Online"
@@ -135510,7 +135509,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "79.90",
           "grams": 150,
           "compare_at_price": "79.90",
