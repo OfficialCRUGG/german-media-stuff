@@ -8664,7 +8664,6 @@
       "product_type": "",
       "tags": [
         "Anime",
-        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime",
         "sale-november-2026",
@@ -37669,7 +37668,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "3.90",
           "grams": 188,
           "compare_at_price": "35.90",
@@ -229270,7 +229269,6 @@
       "product_type": "",
       "tags": [
         "Clearfiles",
-        "Flow:ArtikelstatusAktiv",
         "Online",
         "sale-november-2026"
       ],
@@ -229285,7 +229283,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "8.90",
           "grams": 90,
           "compare_at_price": "12.90",
