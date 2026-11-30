@@ -83215,7 +83215,6 @@
       "tags": [
         "Anime",
         "Crunchyroll",
-        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime",
         "Online",
         "Shounen"
@@ -83231,7 +83230,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "64.90",
           "grams": 320,
           "compare_at_price": "64.90",
