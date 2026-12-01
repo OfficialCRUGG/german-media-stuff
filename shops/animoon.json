@@ -24939,7 +24939,6 @@
         "erotica",
         "fantasy",
         "Manga",
-        "Neuheit",
         "Soapland"
       ],
       "variants": [
@@ -43957,7 +43956,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "29.99",
           "grams": 300,
           "compare_at_price": null,
@@ -48866,11 +48865,9 @@
         "BL",
         "bodyguard",
         "drama",
-        "ecchi",
         "Manga",
-        "preorder",
-        "romance",
-        "vorbestellung"
+        "Neuheit",
+        "romance"
       ],
       "variants": [
         {
@@ -50283,7 +50280,7 @@
               48244274528521
             ]
           },
-          "available": false,
+          "available": true,
           "price": "39.99",
           "grams": 250,
           "compare_at_price": "39.99",
@@ -50972,7 +50969,6 @@
         "harem",
         "isekai",
         "Manga",
-        "Neuheit",
         "romance",
         "SoL"
       ],
