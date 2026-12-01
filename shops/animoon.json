@@ -3895,9 +3895,9 @@
             ]
           },
           "available": true,
-          "price": "49.00",
+          "price": "39.00",
           "grams": 600,
-          "compare_at_price": null,
+          "compare_at_price": "49.00",
           "position": 1,
           "product_id": 9393669964041,
           "created_at": "2024-12-16T18:02:46+01:00"
@@ -3926,9 +3926,9 @@
             ]
           },
           "available": true,
-          "price": "49.00",
+          "price": "39.00",
           "grams": 600,
-          "compare_at_price": null,
+          "compare_at_price": "49.00",
           "position": 2,
           "product_id": 9393669964041,
           "created_at": "2024-12-16T18:02:46+01:00"
@@ -31178,9 +31178,9 @@
             ]
           },
           "available": true,
-          "price": "29.00",
+          "price": "23.00",
           "grams": 600,
-          "compare_at_price": null,
+          "compare_at_price": "29.00",
           "position": 1,
           "product_id": 9393660887305,
           "created_at": "2024-12-16T17:57:54+01:00"
@@ -31209,9 +31209,9 @@
             ]
           },
           "available": true,
-          "price": "29.00",
+          "price": "23.00",
           "grams": 600,
-          "compare_at_price": null,
+          "compare_at_price": "29.00",
           "position": 2,
           "product_id": 9393660887305,
           "created_at": "2024-12-16T17:57:54+01:00"
