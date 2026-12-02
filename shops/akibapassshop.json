@@ -79844,7 +79844,6 @@
       "product_type": "",
       "tags": [
         "Anime",
-        "Flow:ArtikelstatusAktiv",
         "Frisch eingetroffen",
         "KSM Anime",
         "Online",
@@ -79861,7 +79860,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "99.90",
           "grams": 200,
           "compare_at_price": "99.90",
