@@ -3192,7 +3192,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -3248,7 +3249,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -3304,7 +3306,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -3380,7 +3383,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -4477,7 +4481,8 @@
         "Frisch eingetroffen",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -5708,7 +5713,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -8058,6 +8064,7 @@
       "product_type": "",
       "tags": [
         "Anime",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime",
         "Sport"
@@ -8073,7 +8080,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "19.90",
           "grams": 125,
           "compare_at_price": "36.90",
@@ -8490,6 +8497,7 @@
       "product_type": "",
       "tags": [
         "Anime",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime",
         "Sport"
@@ -8505,7 +8513,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "19.90",
           "grams": 124,
           "compare_at_price": "36.90",
@@ -10279,7 +10287,8 @@
         "Dauersale",
         "Drama",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -10346,7 +10355,8 @@
         "Dauersale",
         "Drama",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -24634,7 +24644,8 @@
       "product_type": "",
       "tags": [
         "Online",
-        "Puzzle"
+        "Puzzle",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -28156,6 +28167,7 @@
       "tags": [
         "Frühstücksbrettchen",
         "Online",
+        "sale-dezember-2026",
         "Schneidebrett",
         "warenpost"
       ],
@@ -28171,7 +28183,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "4.90",
           "grams": 110,
           "compare_at_price": "12.90",
           "position": 1,
@@ -30584,6 +30596,7 @@
       "tags": [
         "Musik-CD",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -34725,7 +34738,8 @@
         "Anime",
         "Drama",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -35730,6 +35744,7 @@
         "Anime",
         "Online",
         "peppermint anime",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -35783,7 +35798,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -39154,6 +39170,7 @@
       "tags": [
         "Adventure",
         "Anime",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime"
       ],
@@ -39168,7 +39185,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "9.90",
           "grams": 124,
           "compare_at_price": "36.90",
@@ -41518,7 +41535,8 @@
       "product_type": "",
       "tags": [
         "Dauersale",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -41582,7 +41600,8 @@
       "product_type": "",
       "tags": [
         "Dauersale",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -41646,7 +41665,8 @@
       "product_type": "",
       "tags": [
         "Dauersale",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -52120,6 +52140,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "Untersetzer"
       ],
       "variants": [
@@ -52134,7 +52155,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "4.90",
           "grams": 120,
           "compare_at_price": "14.90",
           "position": 1,
@@ -52981,6 +53002,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -53046,6 +53068,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -53111,6 +53134,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -53176,6 +53200,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -53241,6 +53266,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -53306,6 +53332,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -54518,7 +54545,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -54532,7 +54560,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "41.90",
+          "price": "14.90",
           "grams": 100,
           "compare_at_price": "41.90",
           "position": 1,
@@ -54594,7 +54622,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -54660,7 +54689,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -54736,7 +54766,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -54802,7 +54833,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -54816,7 +54848,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "41.90",
+          "price": "14.90",
           "grams": 100,
           "compare_at_price": "41.90",
           "position": 1,
@@ -54878,7 +54910,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -54944,7 +54977,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -55020,7 +55054,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -55152,7 +55187,8 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -66908,6 +66944,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "Schlüsselanhänger",
         "warenpost"
       ],
@@ -66973,6 +67010,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "Schlüsselanhänger",
         "warenpost"
       ],
@@ -67038,6 +67076,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "Schlüsselanhänger",
         "warenpost"
       ],
@@ -67103,6 +67142,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "Schlüsselanhänger",
         "warenpost"
       ],
@@ -71313,6 +71353,7 @@
       "tags": [
         "Action",
         "Anime",
+        "Flow:ArtikelstatusAktiv",
         "Frisch eingetroffen",
         "Online",
         "peppermint anime",
@@ -71329,7 +71370,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "29.90",
           "grams": 177,
           "compare_at_price": "49.90",
@@ -71766,6 +71807,7 @@
         "Online",
         "peppermint anime",
         "sale-august-2026",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -71845,6 +71887,7 @@
         "Online",
         "peppermint anime",
         "sale-august-2026",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -109304,7 +109347,8 @@
         "Fantasy",
         "Online",
         "peppermint anime",
-        "sale-august-2026"
+        "sale-august-2026",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -140768,7 +140812,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -140782,7 +140827,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "45.90",
+          "price": "29.90",
           "grams": 164,
           "compare_at_price": "45.90",
           "position": 1,
@@ -140826,7 +140871,8 @@
         "Flow:ArtikelstatusAktiv",
         "Frisch eingetroffen",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -159800,6 +159846,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -159813,7 +159861,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "44.90",
           "grams": 220,
           "compare_at_price": "44.90",
@@ -161812,6 +161860,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -161825,7 +161875,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "39.90",
           "grams": 120,
           "compare_at_price": "39.90",
@@ -162896,6 +162946,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -162909,7 +162961,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "79.90",
           "grams": 200,
           "compare_at_price": "79.90",
@@ -181714,6 +181766,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -181727,7 +181781,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "29.90",
           "grams": 570,
           "compare_at_price": "29.90",
@@ -231100,7 +231154,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -231114,7 +231169,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "11.90",
+          "price": "3.90",
           "grams": 60,
           "compare_at_price": "11.90",
           "position": 1,
