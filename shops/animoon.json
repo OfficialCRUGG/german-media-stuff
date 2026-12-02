@@ -46909,6 +46909,7 @@
         "BD/DVD",
         "drama",
         "empfehlung",
+        "released",
         "romance",
         "school",
         "Serie",
@@ -46941,7 +46942,7 @@
             ]
           },
           "available": true,
-          "price": "69.00",
+          "price": "89.99",
           "grams": 400,
           "compare_at_price": "89.99",
           "position": 1,
@@ -46972,7 +46973,7 @@
             ]
           },
           "available": false,
-          "price": "69.00",
+          "price": "89.99",
           "grams": 400,
           "compare_at_price": "89.99",
           "position": 2,
