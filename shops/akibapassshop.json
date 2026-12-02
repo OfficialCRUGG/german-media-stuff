@@ -41342,6 +41342,7 @@
       "product_type": "",
       "tags": [
         "Anime",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime",
         "Sport"
@@ -41357,7 +41358,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "9.90",
           "grams": 127,
           "compare_at_price": "36.90",
@@ -41731,6 +41732,7 @@
       "tags": [
         "Action",
         "Anime",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime"
       ],
@@ -41745,7 +41747,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "9.90",
           "grams": 110,
           "compare_at_price": "39.90",
@@ -57261,6 +57263,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
+        "Flow:ArtikelstatusAktiv",
         "Online"
       ],
       "variants": [
@@ -57274,7 +57277,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "19.90",
           "grams": 404,
           "compare_at_price": "54.90",
@@ -110298,6 +110301,7 @@
       "tags": [
         "Anime",
         "Comedy",
+        "Flow:ArtikelstatusAktiv",
         "FSK18",
         "Online",
         "peppermint anime"
@@ -110313,7 +110317,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "45.90",
           "grams": 114,
           "compare_at_price": "45.90",
@@ -233789,6 +233793,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -233802,7 +233808,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "49.90",
           "grams": 150,
           "compare_at_price": "49.90",
@@ -233842,6 +233848,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
