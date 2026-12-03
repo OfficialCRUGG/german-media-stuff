@@ -79713,7 +79713,6 @@
       "tags": [
         "Adventure",
         "Anime",
-        "Flow:ArtikelstatusAktiv",
         "KSM Anime",
         "Online"
       ],
@@ -79728,7 +79727,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "24.90",
           "grams": 200,
           "compare_at_price": "24.90",
