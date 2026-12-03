@@ -33069,6 +33069,84 @@
       ]
     },
     {
+      "id": 15568984309813,
+      "title": "Neon Genesis Evangelion Komplettbox Blu-ray (Special Edition)",
+      "handle": "neon-genesis-evangelion-komplettbox-blu-ray-special-edition",
+      "published_at": "2026-12-03T08:42:20+01:00",
+      "created_at": "2026-12-03T08:30:49+01:00",
+      "vendor": "LEONINE Distribution GmbH",
+      "product_type": "BluRay",
+      "tags": [
+        "Anime",
+        "Anime Filme",
+        "Blu-ray",
+        "Boxen",
+        "Evangelion",
+        "preorder"
+      ],
+      "variants": [
+        {
+          "id": 68327684571189,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "LEO-00814",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "119.99",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15568984309813,
+          "created_at": "2026-12-03T08:30:49+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 39790808563765,
+          "created_at": "2026-12-03T08:30:58+01:00",
+          "position": 1,
+          "product_id": 15568984309813,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122915481901jpg-251660.jpg?v=1796283060",
+          "width": 1601,
+          "height": 2070
+        },
+        {
+          "id": 39790810005557,
+          "created_at": "2026-12-03T08:31:04+01:00",
+          "position": 2,
+          "product_id": 15568984309813,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122915481902jpg-251711.jpg?v=1796283066",
+          "width": 869,
+          "height": 1146
+        },
+        {
+          "id": 39790810267701,
+          "created_at": "2026-12-03T08:31:10+01:00",
+          "position": 3,
+          "product_id": 15568984309813,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122915481903jpg-251762.jpg?v=1796283072",
+          "width": 3800,
+          "height": 2400
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
       "id": 8038701432885,
       "title": "Neue Geschichten vom Pumuckl - Die Serie",
       "handle": "neue-geschichten-vom-pumuckl-die-serie",
