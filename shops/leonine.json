@@ -42292,6 +42292,141 @@
       ]
     },
     {
+      "id": 15569022484533,
+      "title": "Star Trek - Strange New Worlds - Staffel 4",
+      "handle": "star-trek-strange-new-worlds-staffel-4",
+      "published_at": "2026-12-03T10:04:57+01:00",
+      "created_at": "2026-12-03T08:47:24+01:00",
+      "vendor": "LEONINE Distribution GmbH",
+      "product_type": "DVD",
+      "tags": [
+        "DVD",
+        "preorder",
+        "Science-Fiction",
+        "Star Trek"
+      ],
+      "variants": [
+        {
+          "id": 68328005074997,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "LEO-00816",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "24.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15569022484533,
+          "created_at": "2026-12-03T08:47:24+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 39792646848565,
+          "created_at": "2026-12-03T10:04:40+01:00",
+          "position": 1,
+          "product_id": 15569022484533,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229854252_01.jpg?v=1796288681",
+          "width": 1530,
+          "height": 2163
+        },
+        {
+          "id": 39792646881333,
+          "created_at": "2026-12-03T10:04:40+01:00",
+          "position": 2,
+          "product_id": 15569022484533,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229854252_02.jpg?v=1796288681",
+          "width": 1174,
+          "height": 1879
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15568994205749,
+      "title": "Star Trek - Strange New Worlds - Staffel 4 4K UHD + Blu-ray Lim. Steelbook",
+      "handle": "star-trek-strange-new-worlds-staffel-4-4k-uhd-blu-ray-lim-steelbook",
+      "published_at": "2026-12-03T10:08:28+01:00",
+      "created_at": "2026-12-03T08:36:40+01:00",
+      "vendor": "LEONINE Distribution GmbH",
+      "product_type": "4K UHD",
+      "tags": [
+        "4K",
+        "4K UHD",
+        "Blu-ray",
+        "preorder",
+        "Science-Fiction",
+        "Star Trek",
+        "Steelbooks"
+      ],
+      "variants": [
+        {
+          "id": 68327721369653,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "LEO-00815",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15568994205749,
+          "created_at": "2026-12-03T08:36:40+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 39792667983925,
+          "created_at": "2026-12-03T10:06:26+01:00",
+          "position": 1,
+          "product_id": 15568994205749,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229854276_01.jpg?v=1796288788",
+          "width": 1604,
+          "height": 2024
+        },
+        {
+          "id": 39792668016693,
+          "created_at": "2026-12-03T10:06:26+01:00",
+          "position": 2,
+          "product_id": 15568994205749,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229854276_02.jpg?v=1796288788",
+          "width": 1604,
+          "height": 2024
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
       "id": 15569089495093,
       "title": "Star Trek - Strange New Worlds - Staffel 4 Blu-ray",
       "handle": "star-trek-strange-new-worlds-staffel-4-blu-ray",
@@ -45665,6 +45800,73 @@
           "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/theexpendables4bdlimsteelbookbluray40612291479413d72dpijpg-51995.jpg?v=1792575912",
           "width": 1169,
           "height": 1627
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15569177116725,
+      "title": "The Faculty 4K UHD + Blu-ray",
+      "handle": "the-faculty-4k-uhd-blu-ray",
+      "published_at": "2026-12-03T10:32:29+01:00",
+      "created_at": "2026-12-03T10:02:41+01:00",
+      "vendor": "LEONINE Distribution GmbH",
+      "product_type": "4K UHD",
+      "tags": [
+        "4K UHD",
+        "Blu-ray",
+        "Filme",
+        "Horror",
+        "preorder"
+      ],
+      "variants": [
+        {
+          "id": 68328963670069,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "LEO-00819",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "29.99",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15569177116725,
+          "created_at": "2026-12-03T10:02:41+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 39793763254325,
+          "created_at": "2026-12-03T10:28:57+01:00",
+          "position": 1,
+          "product_id": 15569177116725,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229880299_01.jpg?v=1796290138",
+          "width": 1500,
+          "height": 1915
+        },
+        {
+          "id": 39793763287093,
+          "created_at": "2026-12-03T10:28:57+01:00",
+          "position": 2,
+          "product_id": 15569177116725,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/4061229880299_02.jpg?v=1796290138",
+          "width": 1172,
+          "height": 1680
         }
       ],
       "options": [
@@ -52009,6 +52211,73 @@
           "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/TronLegacy_MA_KeySet_2560x1440_08.jpg?v=1757407600",
           "width": 2560,
           "height": 1440
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15569299341365,
+      "title": "Tropic Thunder 4K UHD + Blu-ray",
+      "handle": "tropic-thunder-4k-uhd-blu-ray",
+      "published_at": "2026-12-03T11:02:49+01:00",
+      "created_at": "2026-12-03T10:51:43+01:00",
+      "vendor": "LEONINE Distribution GmbH",
+      "product_type": "4K UHD",
+      "tags": [
+        "4K UHD",
+        "Blu-ray",
+        "Filme",
+        "Komödie & Drama",
+        "preorder"
+      ],
+      "variants": [
+        {
+          "id": 68329630302261,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "LEO-00821",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "29.99",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15569299341365,
+          "created_at": "2026-12-03T10:51:43+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 39794838601781,
+          "created_at": "2026-12-03T10:52:16+01:00",
+          "position": 1,
+          "product_id": 15569299341365,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573539601jpg-253196.jpg?v=1796291538",
+          "width": 1500,
+          "height": 1915
+        },
+        {
+          "id": 39794839781429,
+          "created_at": "2026-12-03T10:52:20+01:00",
+          "position": 2,
+          "product_id": 15569299341365,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/401357573539602jpg-253247.jpg?v=1796291542",
+          "width": 1172,
+          "height": 1680
         }
       ],
       "options": [
