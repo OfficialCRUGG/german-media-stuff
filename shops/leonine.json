@@ -11038,7 +11038,7 @@
           "featured_image": null,
           "available": true,
           "price": "39.99",
-          "grams": 0,
+          "grams": 1000,
           "compare_at_price": "59.99",
           "position": 1,
           "product_id": 7847787200565,
