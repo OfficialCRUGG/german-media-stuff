@@ -45393,6 +45393,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -45407,7 +45408,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "54.90",
+          "price": "49.90",
           "grams": 270,
           "compare_at_price": "54.90",
           "position": 1,
@@ -45603,7 +45604,8 @@
         "Anime",
         "Crunchyroll",
         "Online",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -45617,7 +45619,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 96,
           "compare_at_price": "24.90",
           "position": 1,
@@ -73589,7 +73591,8 @@
         "Anime",
         "Crunchyroll",
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -73603,7 +73606,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 100,
           "compare_at_price": "69.90",
           "position": 1,
@@ -73652,7 +73655,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -73666,7 +73670,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 108,
           "compare_at_price": "24.90",
           "position": 1,
@@ -74096,6 +74100,7 @@
         "Crunchyroll",
         "Isekai",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -74110,7 +74115,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 291,
           "compare_at_price": "44.90",
           "position": 1,
@@ -74340,6 +74345,7 @@
         "Crunchyroll",
         "Frisch eingetroffen",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -74354,7 +74360,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 277,
           "compare_at_price": "29.90",
           "position": 1,
@@ -75025,6 +75031,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber",
         "Sport"
       ],
@@ -75040,7 +75047,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "44.90",
+          "price": "36.90",
           "grams": 110,
           "compare_at_price": "44.90",
           "position": 1,
@@ -75082,6 +75089,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber",
         "Sport"
       ],
@@ -75097,7 +75105,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 261,
           "compare_at_price": "39.90",
           "position": 1,
@@ -75515,7 +75523,8 @@
         "Anime",
         "Crunchyroll",
         "Isekai",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -75529,7 +75538,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 149,
           "compare_at_price": "39.90",
           "position": 1,
@@ -75578,7 +75587,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -75592,7 +75602,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "12.90",
           "grams": 149,
           "compare_at_price": "34.90",
           "position": 1,
@@ -75825,6 +75835,7 @@
         "Comedy",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -75839,7 +75850,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 110,
           "compare_at_price": "29.90",
           "position": 1,
@@ -76076,7 +76087,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -76090,7 +76102,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 110,
           "compare_at_price": "24.90",
           "position": 1,
@@ -76139,7 +76151,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -76153,7 +76166,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 110,
           "compare_at_price": "34.90",
           "position": 1,
@@ -76272,6 +76285,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sport"
       ],
       "variants": [
@@ -76286,7 +76300,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 481,
           "compare_at_price": "59.90",
           "position": 1,
@@ -76610,6 +76624,7 @@
         "Crunchyroll",
         "Dauersale",
         "Online",
+        "sale-dezember-2026",
         "Sport"
       ],
       "variants": [
@@ -76624,7 +76639,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 150,
           "compare_at_price": "39.90",
           "position": 1,
@@ -76666,6 +76681,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sport"
       ],
       "variants": [
@@ -76680,7 +76696,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 129,
           "compare_at_price": "34.90",
           "position": 1,
@@ -76934,6 +76950,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Shounen"
       ],
       "variants": [
@@ -76948,7 +76965,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "45.90",
           "grams": 345,
           "compare_at_price": "56.90",
           "position": 1,
@@ -77918,7 +77935,8 @@
         "Anime",
         "Crunchyroll",
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -77932,7 +77950,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "12.90",
           "grams": 183,
           "compare_at_price": "29.90",
           "position": 1,
@@ -78028,6 +78046,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -78042,7 +78061,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "79.90",
+          "price": "64.90",
           "grams": 300,
           "compare_at_price": "79.90",
           "position": 1,
@@ -78105,6 +78124,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -78119,7 +78139,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 0,
           "compare_at_price": "69.90",
           "position": 1,
@@ -78402,7 +78422,8 @@
         "Anime",
         "Crunchyroll",
         "Isekai",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -78416,7 +78437,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 149,
           "compare_at_price": "39.90",
           "position": 1,
@@ -78660,6 +78681,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Shounen"
       ],
       "variants": [
@@ -78674,7 +78696,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "56.90",
+          "price": "45.90",
           "grams": 320,
           "compare_at_price": "56.90",
           "position": 1,
@@ -78809,7 +78831,8 @@
         "Anime",
         "Crunchyroll",
         "Isekai",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -78823,7 +78846,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 213,
           "compare_at_price": "69.90",
           "position": 1,
@@ -79027,7 +79050,8 @@
         "Anime",
         "Comedy",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -79041,7 +79065,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "14.90",
+          "price": "12.90",
           "grams": 123,
           "compare_at_price": "24.90",
           "position": 1,
@@ -80595,6 +80619,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -80609,7 +80634,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "44.90",
+          "price": "36.90",
           "grams": 260,
           "compare_at_price": "44.90",
           "position": 1,
@@ -81751,7 +81776,8 @@
         "Flow:ArtikelstatusAktiv",
         "Frisch eingetroffen",
         "Krimi",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -81765,7 +81791,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 408,
           "compare_at_price": "49.90",
           "position": 1,
@@ -81972,7 +81998,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -81986,7 +82013,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "12.90",
           "grams": 121,
           "compare_at_price": "24.90",
           "position": 1,
@@ -82148,7 +82175,8 @@
         "Anime",
         "Crunchyroll",
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -82162,7 +82190,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 189,
           "compare_at_price": "69.90",
           "position": 1,
@@ -82960,6 +82988,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Seinen"
       ],
       "variants": [
@@ -82974,7 +83003,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 198,
           "compare_at_price": "59.90",
           "position": 1,
@@ -83026,7 +83055,8 @@
         "Anime",
         "Crunchyroll",
         "Isekai",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -83040,7 +83070,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 150,
           "compare_at_price": "39.90",
           "position": 1,
@@ -83211,7 +83241,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -83225,7 +83256,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 400,
           "compare_at_price": "79.90",
           "position": 1,
@@ -83398,6 +83429,7 @@
         "Crunchyroll",
         "Online",
         "Romance",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -83412,7 +83444,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 0,
           "compare_at_price": "39.90",
           "position": 1,
@@ -83899,6 +83931,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -83913,7 +83946,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 323,
           "compare_at_price": "44.90",
           "position": 1,
@@ -84053,6 +84086,7 @@
         "Crunchyroll",
         "Isekai",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -84067,7 +84101,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 256,
           "compare_at_price": "44.90",
           "position": 1,
@@ -84617,7 +84651,8 @@
         "Comedy",
         "Crunchyroll",
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -84631,7 +84666,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 130,
           "compare_at_price": "29.90",
           "position": 1,
@@ -85239,6 +85274,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Seinen"
       ],
       "variants": [
@@ -85253,7 +85289,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 273,
           "compare_at_price": "89.90",
           "position": 1,
@@ -85470,6 +85506,7 @@
         "Crunchyroll",
         "Flow:ArtikelstatusAktiv",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -85484,7 +85521,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 296,
           "compare_at_price": "44.90",
           "position": 1,
@@ -85927,7 +85964,8 @@
         "Anime",
         "Crunchyroll",
         "Online",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -85941,7 +85979,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 0,
           "compare_at_price": "34.90",
           "position": 1,
@@ -86278,7 +86316,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -86292,7 +86331,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 135,
           "compare_at_price": "39.90",
           "position": 1,
@@ -92047,7 +92086,8 @@
         "Anime",
         "Crunchyroll",
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -92061,7 +92101,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 99,
           "compare_at_price": "69.90",
           "position": 1,
@@ -92180,7 +92220,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -92194,7 +92235,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 167,
           "compare_at_price": "59.90",
           "position": 1,
@@ -92405,7 +92446,8 @@
         "Anime",
         "Crunchyroll",
         "Isekai",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -92419,7 +92461,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "99.90",
+          "price": "69.90",
           "grams": 760,
           "compare_at_price": "99.90",
           "position": 1,
@@ -92773,7 +92815,8 @@
         "Anime",
         "Crunchyroll",
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -92787,7 +92830,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 116,
           "compare_at_price": "69.90",
           "position": 1,
@@ -93314,7 +93357,8 @@
         "Adventure",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -93328,7 +93372,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "89.90",
+          "price": "72.90",
           "grams": 275,
           "compare_at_price": "89.90",
           "position": 1,
@@ -93463,7 +93507,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -93477,7 +93522,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 140,
           "compare_at_price": "39.90",
           "position": 1,
@@ -93613,7 +93658,8 @@
         "Anime",
         "Crunchyroll",
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -93627,7 +93673,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 173,
           "compare_at_price": "39.90",
           "position": 1,
@@ -93722,7 +93768,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -93736,7 +93783,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 86,
           "compare_at_price": "24.90",
           "position": 1,
@@ -93929,6 +93976,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -93943,7 +93991,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 310,
           "compare_at_price": "44.90",
           "position": 1,
@@ -94388,6 +94436,7 @@
         "Comedy",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -94402,7 +94451,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 302,
           "compare_at_price": "29.90",
           "position": 1,
@@ -106454,6 +106503,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -106468,7 +106518,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 80,
           "compare_at_price": "9.90",
           "position": 1,
@@ -106508,7 +106558,8 @@
       "product_type": "",
       "tags": [
         "Kissen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -106522,7 +106573,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 0,
           "compare_at_price": "24.90",
           "position": 1,
@@ -110497,7 +110548,8 @@
         "Anime",
         "Comedy",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -110511,7 +110563,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 90,
           "compare_at_price": "19.90",
           "position": 1,
@@ -110735,7 +110787,8 @@
         "Anime",
         "Comedy",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -110749,7 +110802,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "17.90",
           "grams": 194,
           "compare_at_price": "19.90",
           "position": 1,
@@ -110973,7 +111026,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -110987,7 +111041,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 146,
           "compare_at_price": "39.90",
           "position": 1,
@@ -111430,6 +111484,7 @@
         "Crunchyroll",
         "Frisch eingetroffen",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber",
         "Slice-of-Life"
       ],
@@ -111445,7 +111500,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "44.90",
+          "price": "36.90",
           "grams": 270,
           "compare_at_price": "44.90",
           "position": 1,
@@ -111545,6 +111600,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -112548,7 +112604,8 @@
         "Anime",
         "Crunchyroll",
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -112562,7 +112619,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 134,
           "compare_at_price": "39.90",
           "position": 1,
@@ -112700,7 +112757,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -112714,7 +112772,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 195,
           "compare_at_price": "79.90",
           "position": 1,
@@ -112849,7 +112907,8 @@
         "Anime",
         "Crunchyroll",
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -112863,7 +112922,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "44.90",
+          "price": "36.90",
           "grams": 286,
           "compare_at_price": "44.90",
           "position": 1,
@@ -113240,7 +113299,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -113254,7 +113314,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 283,
           "compare_at_price": "39.90",
           "position": 1,
@@ -113451,6 +113511,7 @@
         "Crunchyroll",
         "Frisch eingetroffen",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -113465,7 +113526,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "44.90",
+          "price": "36.90",
           "grams": 285,
           "compare_at_price": "44.90",
           "position": 1,
@@ -113621,7 +113682,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -113635,7 +113697,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 215,
           "compare_at_price": "49.90",
           "position": 1,
@@ -114143,7 +114205,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -114157,7 +114220,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 166,
           "compare_at_price": "39.90",
           "position": 1,
@@ -114216,7 +114279,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -114230,7 +114294,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 173,
           "compare_at_price": "34.90",
           "position": 1,
@@ -114292,6 +114356,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -114306,7 +114371,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 151,
           "compare_at_price": "39.90",
           "position": 1,
@@ -114517,7 +114582,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -114531,7 +114597,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 177,
           "compare_at_price": "79.90",
           "position": 1,
@@ -114817,7 +114883,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -114831,7 +114898,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 125,
           "compare_at_price": "39.90",
           "position": 1,
@@ -115580,7 +115647,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -115594,7 +115662,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 372,
           "compare_at_price": "49.90",
           "position": 1,
@@ -115636,7 +115704,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -115650,7 +115719,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 347,
           "compare_at_price": "49.90",
           "position": 1,
@@ -115746,7 +115815,8 @@
         "Crunchyroll",
         "Flow:ArtikelstatusAktiv",
         "Isekai",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -115760,7 +115830,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "41.90",
           "grams": 393,
           "compare_at_price": "59.90",
           "position": 1,
@@ -115799,7 +115869,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -115813,7 +115884,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "26.90",
           "grams": 393,
           "compare_at_price": "49.90",
           "position": 1,
@@ -115852,7 +115923,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -115866,7 +115938,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 79,
           "compare_at_price": "14.90",
           "position": 1,
@@ -116074,7 +116146,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -116088,7 +116161,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 325,
           "compare_at_price": "49.90",
           "position": 1,
@@ -116237,7 +116310,8 @@
         "Anime",
         "Crunchyroll",
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -116251,7 +116325,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 117,
           "compare_at_price": "69.90",
           "position": 1,
@@ -116495,7 +116569,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -116509,7 +116584,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "89.90",
+          "price": "79.90",
           "grams": 588,
           "compare_at_price": "109.90",
           "position": 1,
@@ -116604,7 +116679,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -116618,7 +116694,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 349,
           "compare_at_price": "49.90",
           "position": 1,
@@ -116713,7 +116789,8 @@
         "Anime",
         "Crunchyroll",
         "Mystery",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -116727,7 +116804,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 119,
           "compare_at_price": "69.90",
           "position": 1,
@@ -117087,7 +117164,8 @@
         "Action",
         "Anime",
         "Crunchyroll",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -117101,7 +117179,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 433,
           "compare_at_price": "49.90",
           "position": 1,
@@ -117346,6 +117424,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -117360,7 +117439,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "44.90",
+          "price": "36.90",
           "grams": 168,
           "compare_at_price": "44.90",
           "position": 1,
@@ -117423,6 +117502,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -117437,7 +117517,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 168,
           "compare_at_price": "39.90",
           "position": 1,
@@ -117497,7 +117577,8 @@
       "product_type": "",
       "tags": [
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -117511,7 +117592,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "44.90",
+          "price": "32.90",
           "grams": 299,
           "compare_at_price": "44.90",
           "position": 1,
@@ -117580,7 +117661,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -117594,7 +117676,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 298,
           "compare_at_price": "39.90",
           "position": 1,
@@ -117663,7 +117745,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -117677,7 +117760,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "28.90",
           "grams": 137,
           "compare_at_price": "39.90",
           "position": 1,
@@ -117862,7 +117945,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -117876,7 +117960,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "89.90",
+          "price": "72.90",
           "grams": 284,
           "compare_at_price": "89.90",
           "position": 1,
@@ -117935,7 +118019,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -117949,7 +118034,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "12.90",
           "grams": 115,
           "compare_at_price": "14.90",
           "position": 1,
@@ -118114,7 +118199,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -118128,7 +118214,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "44.90",
+          "price": "36.90",
           "grams": 150,
           "compare_at_price": "44.90",
           "position": 1,
@@ -118167,7 +118253,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -118181,7 +118268,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 140,
           "compare_at_price": "39.90",
           "position": 1,
@@ -119289,7 +119376,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -119303,7 +119391,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 140,
           "compare_at_price": "29.90",
           "position": 1,
@@ -119343,7 +119431,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -119357,7 +119446,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 140,
           "compare_at_price": "29.90",
           "position": 1,
@@ -119397,7 +119486,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -119411,7 +119501,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 130,
           "compare_at_price": "29.90",
           "position": 1,
@@ -120055,7 +120145,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -120069,7 +120160,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 358,
           "compare_at_price": "49.90",
           "position": 1,
@@ -120161,7 +120252,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -120175,7 +120267,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 298,
           "compare_at_price": "89.90",
           "position": 1,
@@ -120382,7 +120474,8 @@
       "product_type": "",
       "tags": [
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -120396,7 +120489,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 175,
           "compare_at_price": "39.90",
           "position": 1,
@@ -120730,7 +120823,8 @@
         "Action",
         "Comedy",
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -120744,7 +120838,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 251,
           "compare_at_price": "44.90",
           "position": 1,
@@ -121051,7 +121145,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -121065,7 +121160,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "79.90",
+          "price": "64.90",
           "grams": 199,
           "compare_at_price": "79.90",
           "position": 1,
@@ -121407,7 +121502,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -121421,7 +121517,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "109.90",
+          "price": "88.90",
           "grams": 389,
           "compare_at_price": "109.90",
           "position": 1,
@@ -121567,6 +121663,7 @@
         "Crunchyroll",
         "Flow:ArtikelstatusAktiv",
         "Online",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -121581,7 +121678,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 150,
           "compare_at_price": "39.90",
           "position": 1,
@@ -121713,7 +121810,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -121727,7 +121825,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 180,
           "compare_at_price": "59.90",
           "position": 1,
@@ -122238,7 +122336,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -122252,7 +122351,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 111,
           "compare_at_price": "59.90",
           "position": 1,
@@ -122428,7 +122527,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -122442,7 +122542,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "79.90",
+          "price": "64.90",
           "grams": 198,
           "compare_at_price": "79.90",
           "position": 1,
@@ -122647,7 +122747,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -122661,7 +122762,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "56.90",
+          "price": "45.90",
           "grams": 314,
           "compare_at_price": "56.90",
           "position": 1,
@@ -122720,7 +122821,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -122734,7 +122836,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 318,
           "compare_at_price": "49.90",
           "position": 1,
@@ -123701,7 +123803,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -123715,7 +123818,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 280,
           "compare_at_price": "39.90",
           "position": 1,
@@ -123784,7 +123887,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -123798,7 +123902,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "28.90",
           "grams": 138,
           "compare_at_price": "39.90",
           "position": 1,
@@ -123857,7 +123961,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -123871,7 +123976,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 137,
           "compare_at_price": "34.90",
           "position": 1,
@@ -123931,7 +124036,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -123945,7 +124051,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 94,
           "compare_at_price": "19.90",
           "position": 1,
@@ -124160,7 +124266,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -124174,7 +124281,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "17.90",
           "grams": 178,
           "compare_at_price": "19.90",
           "position": 1,
@@ -124296,7 +124403,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -124310,7 +124418,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "69.90",
+          "price": "59.90",
           "grams": 157,
           "compare_at_price": "69.90",
           "position": 1,
@@ -124662,7 +124770,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -124676,7 +124785,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 178,
           "compare_at_price": "24.90",
           "position": 1,
@@ -124809,7 +124918,8 @@
       "product_type": "",
       "tags": [
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -124823,7 +124933,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 156,
           "compare_at_price": "24.90",
           "position": 1,
@@ -124882,7 +124992,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -124896,7 +125007,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 146,
           "compare_at_price": "69.90",
           "position": 1,
@@ -125551,7 +125662,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -125565,7 +125677,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 265,
           "compare_at_price": "39.90",
           "position": 1,
@@ -125638,6 +125750,7 @@
         "Crunchyroll",
         "Flow:ArtikelstatusAktiv",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber",
         "Sport"
       ],
@@ -125653,7 +125766,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 179,
           "compare_at_price": "69.90",
           "position": 1,
@@ -125714,7 +125827,8 @@
       "tags": [
         "Auf Lager",
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -125728,7 +125842,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "109.90",
+          "price": "88.90",
           "grams": 221,
           "compare_at_price": "109.90",
           "position": 1,
@@ -125860,7 +125974,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -125874,7 +125989,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "79.90",
+          "price": "68.90",
           "grams": 143,
           "compare_at_price": "79.90",
           "position": 1,
@@ -126039,7 +126154,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -126053,7 +126169,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 370,
           "compare_at_price": "49.90",
           "position": 1,
@@ -126206,7 +126322,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -126220,7 +126337,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 143,
           "compare_at_price": "39.90",
           "position": 1,
@@ -127295,7 +127412,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -127309,7 +127427,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 186,
           "compare_at_price": "69.90",
           "position": 1,
@@ -127587,7 +127705,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -127601,7 +127720,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 188,
           "compare_at_price": "69.90",
           "position": 1,
@@ -127713,7 +127832,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -127727,7 +127847,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 406,
           "compare_at_price": "59.90",
           "position": 1,
@@ -127828,6 +127948,7 @@
         "Crunchyroll",
         "Frisch eingetroffen",
         "Online",
+        "sale-dezember-2026",
         "Seinen"
       ],
       "variants": [
@@ -127842,7 +127963,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "99.90",
+          "price": "80.90",
           "grams": 388,
           "compare_at_price": "99.90",
           "position": 1,
@@ -127999,6 +128120,7 @@
         "Crunchyroll",
         "Flow:ArtikelstatusAktiv",
         "Online",
+        "sale-dezember-2026",
         "Sport"
       ],
       "variants": [
@@ -128013,7 +128135,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 404,
           "compare_at_price": "44.90",
           "position": 1,
@@ -128109,6 +128231,7 @@
         "Crunchyroll",
         "Flow:ArtikelstatusAktiv",
         "Online",
+        "sale-dezember-2026",
         "Sport"
       ],
       "variants": [
@@ -128123,7 +128246,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 385,
           "compare_at_price": "44.90",
           "position": 1,
@@ -128428,7 +128551,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -128442,7 +128566,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 358,
           "compare_at_price": "89.90",
           "position": 1,
@@ -128748,7 +128872,8 @@
       "product_type": "",
       "tags": [
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -128762,7 +128887,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "89.90",
+          "price": "72.90",
           "grams": 660,
           "compare_at_price": "139.85",
           "position": 1,
@@ -128854,7 +128979,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -128868,7 +128994,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "99.90",
+          "price": "80.90",
           "grams": 734,
           "compare_at_price": "99.90",
           "position": 1,
@@ -129492,7 +129618,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -129506,7 +129633,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 173,
           "compare_at_price": "69.90",
           "position": 1,
@@ -133811,7 +133938,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -133825,7 +133953,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 208,
           "compare_at_price": "69.90",
           "position": 1,
@@ -133917,7 +134045,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -133931,7 +134060,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 202,
           "compare_at_price": "59.90",
           "position": 1,
@@ -153945,7 +154074,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -153959,7 +154089,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 126,
           "compare_at_price": "34.90",
           "position": 1,
@@ -154323,7 +154453,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -154337,7 +154468,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "64.90",
+          "price": "52.90",
           "grams": 298,
           "compare_at_price": "64.90",
           "position": 1,
@@ -154862,7 +154993,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -154876,7 +155008,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "109.90",
+          "price": "88.90",
           "grams": 261,
           "compare_at_price": "109.90",
           "position": 1,
@@ -155406,7 +155538,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -155420,7 +155553,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 186,
           "compare_at_price": "69.90",
           "position": 1,
@@ -155661,6 +155794,7 @@
         "Anime",
         "Crunchyroll",
         "Online",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -155675,7 +155809,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 148,
           "compare_at_price": "39.90",
           "position": 1,
@@ -155788,7 +155922,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -155802,7 +155937,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 162,
           "compare_at_price": "39.90",
           "position": 1,
@@ -155851,7 +155986,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -155865,7 +156001,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 163,
           "compare_at_price": "39.90",
           "position": 1,
@@ -156040,7 +156176,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -156054,7 +156191,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 424,
           "compare_at_price": "69.90",
           "position": 1,
@@ -156146,7 +156283,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -156160,7 +156298,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 252,
           "compare_at_price": "59.90",
           "position": 1,
@@ -156411,7 +156549,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -156425,7 +156564,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "39.90",
+          "price": "34.90",
           "grams": 172,
           "compare_at_price": "39.90",
           "position": 1,
@@ -156484,7 +156623,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -156498,7 +156638,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "29.90",
           "grams": 171,
           "compare_at_price": "34.90",
           "position": 1,
@@ -156663,7 +156803,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -156677,7 +156818,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "79.90",
+          "price": "64.90",
           "grams": 495,
           "compare_at_price": "79.90",
           "position": 1,
@@ -157034,7 +157175,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -157048,7 +157190,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 314,
           "compare_at_price": "39.90",
           "position": 1,
@@ -157140,7 +157282,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -157154,7 +157297,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 383,
           "compare_at_price": "29.90",
           "position": 1,
@@ -157478,7 +157621,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -157492,7 +157636,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 166,
           "compare_at_price": "69.90",
           "position": 1,
@@ -157697,7 +157841,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -157711,7 +157856,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 134,
           "compare_at_price": "34.90",
           "position": 1,
@@ -157843,7 +157988,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -157857,7 +158003,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "79.90",
+          "price": "64.90",
           "grams": 598,
           "compare_at_price": "79.90",
           "position": 1,
@@ -158022,7 +158168,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -158036,7 +158183,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "44.90",
+          "price": "38.90",
           "grams": 237,
           "compare_at_price": "44.90",
           "position": 1,
@@ -158218,7 +158365,9 @@
       "created_at": "2026-06-23T14:59:10+02:00",
       "vendor": "Crunchyroll",
       "product_type": "",
-      "tags": [],
+      "tags": [
+        "sale-dezember-2026"
+      ],
       "variants": [
         {
           "id": 58078887411976,
@@ -158231,7 +158380,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "99.90",
+          "price": "85.90",
           "grams": 1058,
           "compare_at_price": "99.90",
           "position": 1,
@@ -165143,7 +165292,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -165157,7 +165307,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "12.90",
           "grams": 0,
           "compare_at_price": "14.90",
           "position": 1,
@@ -220315,7 +220465,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -220329,7 +220480,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "12.90",
+          "price": "10.90",
           "grams": 0,
           "compare_at_price": "12.90",
           "position": 1,
@@ -220697,7 +220848,8 @@
       "product_type": "",
       "tags": [
         "Kissen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -220711,7 +220863,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 0,
           "compare_at_price": "24.90",
           "position": 1,
@@ -220967,7 +221119,8 @@
       "product_type": "",
       "tags": [
         "Kissen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -220981,7 +221134,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 0,
           "compare_at_price": "24.90",
           "position": 1,
