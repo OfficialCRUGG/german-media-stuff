@@ -11981,7 +11981,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "4.40",
+          "price": "9.90",
           "grams": 90,
           "compare_at_price": "19.90",
           "position": 1,
@@ -16375,7 +16375,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "19.90",
           "grams": 800,
           "compare_at_price": "19.90",
           "position": 1,
@@ -23230,7 +23230,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "3.90",
+          "price": "4.90",
           "grams": 10,
           "compare_at_price": "4.90",
           "position": 1,
@@ -23360,7 +23360,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "3.90",
+          "price": "4.90",
           "grams": 10,
           "compare_at_price": "4.90",
           "position": 1,
@@ -23683,7 +23683,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "3.90",
+          "price": "4.90",
           "grams": 0,
           "compare_at_price": "4.90",
           "position": 1,
@@ -29972,7 +29972,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "5.40",
+          "price": "14.90",
           "grams": 80,
           "compare_at_price": "14.90",
           "position": 1,
@@ -51687,7 +51687,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -51754,7 +51754,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -51886,7 +51886,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -51953,7 +51953,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "12.90",
+          "price": "19.90",
           "grams": 150,
           "compare_at_price": "34.90",
           "position": 1,
@@ -52460,7 +52460,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "12.90",
           "grams": 110,
           "compare_at_price": "12.90",
           "position": 1,
@@ -53900,7 +53900,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "9.40",
+          "price": "19.90",
           "grams": 186,
           "compare_at_price": "45.90",
           "position": 1,
@@ -53975,7 +53975,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "9.40",
+          "price": "19.90",
           "grams": 179,
           "compare_at_price": "45.90",
           "position": 1,
@@ -55411,7 +55411,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "8.40",
+          "price": "9.90",
           "grams": 103,
           "compare_at_price": "41.90",
           "position": 1,
@@ -55768,7 +55768,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "7.90",
+          "price": "14.90",
           "grams": 160,
           "compare_at_price": "38.90",
           "position": 1,
@@ -56035,7 +56035,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "21.90",
           "grams": 110,
           "compare_at_price": "21.90",
           "position": 1,
@@ -56100,7 +56100,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.40",
+          "price": "19.90",
           "grams": 410,
           "compare_at_price": "65.90",
           "position": 1,
@@ -56258,7 +56258,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "2.90",
+          "price": "6.90",
           "grams": 115,
           "compare_at_price": "21.90",
           "position": 1,
@@ -66769,7 +66769,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "6.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -66835,7 +66835,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "6.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -66901,7 +66901,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "6.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -67247,7 +67247,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "18.90",
+          "price": "24.90",
           "grams": 50,
           "compare_at_price": "24.90",
           "position": 1,
@@ -67333,7 +67333,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "6.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -67399,7 +67399,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "6.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -67465,7 +67465,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "6.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -67531,7 +67531,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "16.90",
+          "price": "24.90",
           "grams": 60,
           "compare_at_price": "24.90",
           "position": 1,
@@ -67765,7 +67765,8 @@
       "product_type": "",
       "tags": [
         "Online",
-        "Poster"
+        "Poster",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -67779,7 +67780,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "11.90",
+          "price": "7.90",
           "grams": 900,
           "compare_at_price": "11.90",
           "position": 1,
@@ -67820,6 +67821,7 @@
       "tags": [
         "Dauersale",
         "Online",
+        "sale-dezember-2026",
         "Wallscroll",
         "Wandbanner"
       ],
@@ -67835,7 +67837,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "14.90",
           "grams": 150,
           "compare_at_price": "34.90",
           "position": 1,
@@ -68150,7 +68152,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "8.90",
+          "price": "24.90",
           "grams": 810,
           "compare_at_price": "24.90",
           "position": 1,
@@ -68741,6 +68743,7 @@
       "tags": [
         "Frühstücksbrettchen",
         "Online",
+        "sale-dezember-2026",
         "Schneidebrett",
         "warenpost"
       ],
@@ -68756,7 +68759,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "8.40",
           "grams": 110,
           "compare_at_price": "12.90",
           "position": 1,
@@ -69353,6 +69356,7 @@
         "Dauersale",
         "Musik-CD",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -69367,7 +69371,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "9.90",
           "grams": 100,
           "compare_at_price": "34.90",
           "position": 1,
@@ -69593,7 +69597,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.40",
+          "price": "4.90",
           "grams": 111,
           "compare_at_price": "21.90",
           "position": 1,
@@ -102710,6 +102714,7 @@
       "tags": [
         "Dauersale",
         "Online",
+        "sale-dezember-2026",
         "Wallscroll",
         "Wandbanner"
       ],
@@ -102725,7 +102730,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "14.90",
           "grams": 150,
           "compare_at_price": "34.90",
           "position": 1,
@@ -102766,6 +102771,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -102780,7 +102786,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -102831,6 +102837,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -102845,7 +102852,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -102896,6 +102903,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -102910,7 +102918,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -102961,6 +102969,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -102975,7 +102984,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -103026,6 +103035,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -103040,7 +103050,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -103091,6 +103101,7 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -103105,7 +103116,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -103220,6 +103231,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "Schlüsselanhänger",
         "warenpost"
       ],
@@ -103235,7 +103247,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -103285,6 +103297,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "Schlüsselanhänger",
         "warenpost"
       ],
@@ -103300,7 +103313,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -103350,6 +103363,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "Schlüsselanhänger",
         "warenpost"
       ],
@@ -103365,7 +103379,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -103415,6 +103429,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "Schlüsselanhänger",
         "warenpost"
       ],
@@ -103430,7 +103445,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -103480,6 +103495,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "Schlüsselanhänger",
         "warenpost"
       ],
@@ -103495,7 +103511,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -106214,6 +106230,7 @@
         "Acrylaufsteller",
         "Dauersale",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -106228,7 +106245,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "44.50",
+          "price": "38.90",
           "grams": 120,
           "compare_at_price": "59.40",
           "position": 1,
@@ -108307,7 +108324,8 @@
         "Drama",
         "Musik",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -108321,7 +108339,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "32.90",
+          "price": "24.90",
           "grams": 140,
           "compare_at_price": "43.90",
           "position": 1,
@@ -108395,7 +108413,8 @@
         "Drama",
         "Musik",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -108409,7 +108428,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "32.90",
+          "price": "24.90",
           "grams": 144,
           "compare_at_price": "43.90",
           "position": 1,
@@ -137910,7 +137929,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -137924,7 +137944,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -137973,7 +137993,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -137987,7 +138008,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -138036,7 +138057,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -138050,7 +138072,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 10,
           "compare_at_price": "4.90",
           "position": 1,
@@ -138099,7 +138121,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -138113,7 +138136,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -138162,7 +138185,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -138176,7 +138200,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -138225,7 +138249,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -138239,7 +138264,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -138288,7 +138313,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -138302,7 +138328,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -139026,6 +139052,7 @@
         "Musik",
         "Online",
         "peppermint anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -139040,7 +139067,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "43.90",
+          "price": "29.90",
           "grams": 141,
           "compare_at_price": "43.90",
           "position": 1,
@@ -139096,6 +139123,7 @@
         "Musik",
         "Online",
         "peppermint anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -139110,7 +139138,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "43.90",
+          "price": "29.90",
           "grams": 138,
           "compare_at_price": "43.90",
           "position": 1,
@@ -176884,7 +176912,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -176898,7 +176927,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "8.40",
           "grams": 80,
           "compare_at_price": "12.90",
           "position": 1,
@@ -176967,7 +176996,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -176981,7 +177011,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -183170,7 +183200,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "45.90",
           "grams": 163,
           "compare_at_price": "45.90",
           "position": 1,
@@ -223089,7 +223119,8 @@
       "product_type": "",
       "tags": [
         "AnimagiC-Merch",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -223103,7 +223134,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "12.90",
+          "price": "8.40",
           "grams": 110,
           "compare_at_price": "12.90",
           "position": 1,
@@ -223142,7 +223173,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -223156,7 +223188,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 110,
           "compare_at_price": "9.90",
           "position": 1,
@@ -224931,7 +224963,8 @@
       "product_type": "",
       "tags": [
         "AnimagiC-Merch",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -224945,7 +224978,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "22.90",
           "grams": 300,
           "compare_at_price": "34.90",
           "position": 1,
@@ -225153,7 +225186,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -225167,7 +225201,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 110,
           "compare_at_price": "9.90",
           "position": 1,
