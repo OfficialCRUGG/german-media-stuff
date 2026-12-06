@@ -139119,7 +139119,6 @@
         "Anime",
         "Click&Collect",
         "Drama",
-        "Flow:ArtikelstatusAktiv",
         "Musik",
         "Online",
         "peppermint anime",
@@ -189985,8 +189984,6 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
-        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Merch"
       ],
       "variants": [
@@ -190000,7 +189997,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "39.90",
           "grams": 1850,
           "compare_at_price": "49.90",
