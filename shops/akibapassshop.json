@@ -159965,7 +159965,6 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
@@ -161517,7 +161516,6 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
@@ -162316,7 +162314,6 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -162330,7 +162327,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "69.90",
           "grams": 244,
           "compare_at_price": "69.90",
@@ -162981,7 +162978,6 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
@@ -168060,7 +168056,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "59.90",
           "grams": 236,
           "compare_at_price": "69.90",
@@ -168893,6 +168889,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -168908,7 +168906,7 @@
           "featured_image": null,
           "available": true,
           "price": "69.90",
-          "grams": 0,
+          "grams": 170,
           "compare_at_price": "69.90",
           "position": 1,
           "product_id": 12272570630408,
@@ -169019,6 +169017,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -169034,7 +169034,7 @@
           "featured_image": null,
           "available": true,
           "price": "29.90",
-          "grams": 0,
+          "grams": 70,
           "compare_at_price": "29.90",
           "position": 1,
           "product_id": 12272564896008,
@@ -169095,9 +169095,9 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "79.90",
-          "grams": 0,
+          "grams": 110,
           "compare_at_price": "79.90",
           "position": 1,
           "product_id": 12286376313096,
@@ -181762,7 +181762,6 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
@@ -185272,7 +185271,6 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
@@ -185776,7 +185774,7 @@
           "featured_image": null,
           "available": true,
           "price": "49.90",
-          "grams": 0,
+          "grams": 160,
           "compare_at_price": "49.90",
           "position": 1,
           "product_id": 12524652986632,
@@ -206005,7 +206003,6 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Merch"
       ],
@@ -206113,7 +206110,6 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Merch"
       ],
