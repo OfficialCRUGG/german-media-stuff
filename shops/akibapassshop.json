@@ -81460,7 +81460,6 @@
       "tags": [
         "Action",
         "Anime",
-        "Flow:ArtikelstatusAktiv",
         "KSM Anime",
         "Online",
         "sale-dezember-2026"
@@ -81476,7 +81475,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "80.90",
           "grams": 500,
           "compare_at_price": "99.90",
