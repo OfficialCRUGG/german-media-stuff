@@ -45015,7 +45015,8 @@
         "Drama",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -45029,7 +45030,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 120,
           "compare_at_price": "19.90",
           "position": 1,
@@ -45128,7 +45129,8 @@
         "Fantasy",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -45142,7 +45144,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "27.90",
+          "price": "22.90",
           "grams": 130,
           "compare_at_price": "27.90",
           "position": 1,
@@ -46112,7 +46114,8 @@
         "Anime",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -46126,7 +46129,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "27.90",
+          "price": "22.90",
           "grams": 170,
           "compare_at_price": "27.90",
           "position": 1,
@@ -46223,7 +46226,8 @@
         "Adventure",
         "Anime",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -46237,7 +46241,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 90,
           "compare_at_price": "29.90",
           "position": 1,
@@ -46391,7 +46395,8 @@
         "Anime",
         "Drama",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -46405,7 +46410,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 0,
           "compare_at_price": "19.90",
           "position": 1,
@@ -46609,7 +46614,8 @@
         "Anime",
         "Drama",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -46623,7 +46629,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 180,
           "compare_at_price": "24.90",
           "position": 1,
@@ -46778,7 +46784,8 @@
         "Anime",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -46792,7 +46799,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "54.90",
+          "price": "44.90",
           "grams": 180,
           "compare_at_price": "54.90",
           "position": 1,
@@ -46891,7 +46898,8 @@
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
         "Online",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -46905,7 +46913,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 130,
           "compare_at_price": "24.90",
           "position": 1,
@@ -47191,7 +47199,8 @@
         "Anime",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -47205,7 +47214,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "54.90",
+          "price": "44.90",
           "grams": 300,
           "compare_at_price": "54.90",
           "position": 1,
@@ -57986,6 +57995,7 @@
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
         "Online",
+        "sale-dezember-2026",
         "Sport"
       ],
       "variants": [
@@ -58000,7 +58010,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 80,
           "compare_at_price": "24.90",
           "position": 1,
@@ -58211,7 +58221,8 @@
         "Fantasy",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -58225,7 +58236,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 110,
           "compare_at_price": "24.90",
           "position": 1,
@@ -58436,6 +58447,7 @@
         "Blu-ray",
         "KSM Anime",
         "Online",
+        "sale-dezember-2026",
         "Season 1"
       ],
       "variants": [
@@ -58450,7 +58462,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 270,
           "compare_at_price": "39.90",
           "position": 1,
@@ -59856,7 +59868,8 @@
         "Anime",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -59870,7 +59883,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 150,
           "compare_at_price": "59.90",
           "position": 1,
@@ -60092,7 +60105,8 @@
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
         "Live-Action",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -60106,7 +60120,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 70,
           "compare_at_price": "24.90",
           "position": 1,
@@ -60316,7 +60330,8 @@
         "Action",
         "Anime",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -60330,7 +60345,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 150,
           "compare_at_price": "39.90",
           "position": 1,
@@ -60484,6 +60499,7 @@
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
         "Online",
+        "sale-dezember-2026",
         "Shounen"
       ],
       "variants": [
@@ -60498,7 +60514,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 120,
           "compare_at_price": "29.90",
           "position": 1,
@@ -72995,7 +73011,8 @@
         "Drama",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -73009,7 +73026,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 180,
           "compare_at_price": "24.90",
           "position": 1,
@@ -73052,7 +73069,8 @@
         "Boys Love",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -73066,7 +73084,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "6.40",
           "grams": 0,
           "compare_at_price": "7.90",
           "position": 1,
@@ -79728,7 +79746,8 @@
         "Adventure",
         "Anime",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -79742,7 +79761,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 200,
           "compare_at_price": "24.90",
           "position": 1,
@@ -79785,6 +79804,7 @@
         "KSM Anime",
         "Musik",
         "Online",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -79799,7 +79819,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 250,
           "compare_at_price": "39.90",
           "position": 1,
@@ -79841,7 +79861,8 @@
         "Anime",
         "Kizuna AI",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -79855,7 +79876,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 150,
           "compare_at_price": "69.90",
           "position": 1,
@@ -79898,7 +79919,8 @@
         "Frisch eingetroffen",
         "KSM Anime",
         "Online",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -79912,7 +79934,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "99.90",
+          "price": "80.90",
           "grams": 200,
           "compare_at_price": "99.90",
           "position": 1,
@@ -80067,7 +80089,8 @@
         "Anime",
         "KSM Anime",
         "Musik",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -80081,7 +80104,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 0,
           "compare_at_price": "39.90",
           "position": 1,
@@ -80124,7 +80147,8 @@
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
         "Online",
-        "Romance"
+        "Romance",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -80138,7 +80162,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "79.90",
+          "price": "64.90",
           "grams": 250,
           "compare_at_price": "79.90",
           "position": 1,
@@ -80181,7 +80205,8 @@
         "Drama",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -80195,9 +80220,9 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 190,
-          "compare_at_price": "49.90",
+          "compare_at_price": "69.90",
           "position": 1,
           "product_id": 10261442887944,
           "created_at": "2025-05-28T15:55:14+02:00"
@@ -80238,6 +80263,7 @@
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
         "Online",
+        "sale-dezember-2026",
         "Sport"
       ],
       "variants": [
@@ -80252,7 +80278,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "99.90",
+          "price": "80.90",
           "grams": 740,
           "compare_at_price": "99.90",
           "position": 1,
@@ -81415,7 +81441,8 @@
         "Comedy",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -81429,7 +81456,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "79.90",
+          "price": "64.90",
           "grams": 500,
           "compare_at_price": "79.90",
           "position": 1,
@@ -81472,7 +81499,8 @@
         "Anime",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -81486,7 +81514,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "99.90",
+          "price": "80.90",
           "grams": 500,
           "compare_at_price": "99.90",
           "position": 1,
@@ -86821,7 +86849,8 @@
         "Anime",
         "Fantasy",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -86835,7 +86864,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 500,
           "compare_at_price": "49.90",
           "position": 1,
@@ -86877,7 +86906,8 @@
         "Action",
         "Anime",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -86891,7 +86921,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "74.90",
+          "price": "60.90",
           "grams": 120,
           "compare_at_price": "74.90",
           "position": 1,
@@ -86933,6 +86963,7 @@
         "Anime",
         "KSM Anime",
         "Online",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -86947,7 +86978,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 190,
           "compare_at_price": "69.90",
           "position": 1,
@@ -86990,7 +87021,8 @@
         "Anime",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -87004,9 +87036,9 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 190,
-          "compare_at_price": "64.90",
+          "compare_at_price": "69.90",
           "position": 1,
           "product_id": 10261481586952,
           "created_at": "2025-05-28T16:04:46+02:00"
@@ -87047,7 +87079,8 @@
         "Anime",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -87061,9 +87094,9 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 190,
-          "compare_at_price": "64.90",
+          "compare_at_price": "69.90",
           "position": 1,
           "product_id": 10261481685256,
           "created_at": "2025-05-28T16:04:48+02:00"
@@ -87103,6 +87136,7 @@
         "Anime",
         "KSM Anime",
         "Online",
+        "sale-dezember-2026",
         "Sci-Fi"
       ],
       "variants": [
@@ -87117,9 +87151,9 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "79.90",
+          "price": "64.90",
           "grams": 500,
-          "compare_at_price": "74.90",
+          "compare_at_price": "79.90",
           "position": 1,
           "product_id": 10261481718024,
           "created_at": "2025-05-28T16:04:49+02:00"
@@ -87905,7 +87939,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -87919,7 +87954,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 90,
           "compare_at_price": "9.90",
           "position": 1,
@@ -134300,7 +134335,8 @@
         "Action",
         "Anime",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -134314,7 +134350,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 120,
           "compare_at_price": "49.90",
           "position": 1,
@@ -134357,6 +134393,7 @@
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
         "Online",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -134371,7 +134408,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 150,
           "compare_at_price": "69.90",
           "position": 1,
@@ -134413,7 +134450,8 @@
         "Anime",
         "Fantasy",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -134427,7 +134465,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 500,
           "compare_at_price": "49.90",
           "position": 1,
@@ -134638,6 +134676,7 @@
         "Kizuna AI",
         "KSM Anime",
         "Online",
+        "sale-dezember-2026",
         "Vtuber"
       ],
       "variants": [
@@ -134652,7 +134691,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 120,
           "compare_at_price": "69.90",
           "position": 1,
@@ -134695,7 +134734,8 @@
         "Flow:ArtikelstatusAktiv",
         "Girls Love",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -134709,7 +134749,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 120,
           "compare_at_price": "49.90",
           "position": 1,
@@ -134751,7 +134791,8 @@
         "Adventure",
         "Anime",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -134765,7 +134806,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 110,
           "compare_at_price": "49.90",
           "position": 1,
@@ -134807,7 +134848,8 @@
         "Action",
         "Anime",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -134821,7 +134863,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "89.90",
+          "price": "72.90",
           "grams": 150,
           "compare_at_price": "89.90",
           "position": 1,
@@ -134919,7 +134961,8 @@
         "Anime",
         "Isekai",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -134933,7 +134976,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "79.90",
+          "price": "64.90",
           "grams": 150,
           "compare_at_price": "79.90",
           "position": 1,
@@ -134977,7 +135020,8 @@
         "Flow:ArtikelstatusAktiv",
         "Frisch eingetroffen",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -134991,7 +135035,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "22.90",
+          "price": "18.90",
           "grams": 100,
           "compare_at_price": "22.90",
           "position": 1,
@@ -135139,7 +135183,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -135153,7 +135198,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 160,
           "compare_at_price": "69.90",
           "position": 1,
@@ -135246,7 +135291,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -135260,7 +135306,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "56.90",
           "grams": 180,
           "compare_at_price": "69.90",
           "position": 1,
@@ -135299,7 +135345,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -135313,7 +135360,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "79.90",
+          "price": "64.90",
           "grams": 210,
           "compare_at_price": "79.90",
           "position": 1,
@@ -135353,7 +135400,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -135367,7 +135415,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 70,
           "compare_at_price": "24.90",
           "position": 1,
@@ -135622,7 +135670,8 @@
         "Drama",
         "Flow:ArtikelstatusAktiv",
         "KSM Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -135636,9 +135685,9 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "22.90",
+          "price": "18.90",
           "grams": 170,
-          "compare_at_price": "19.90",
+          "compare_at_price": "22.90",
           "position": 1,
           "product_id": 10261571698952,
           "created_at": "2025-05-28T16:36:26+02:00"
@@ -135781,7 +135830,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -135795,7 +135845,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 175,
           "compare_at_price": "34.90",
           "position": 1,
@@ -135887,7 +135937,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -135901,7 +135952,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 175,
           "compare_at_price": "34.90",
           "position": 1,
@@ -135993,7 +136044,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -136007,7 +136059,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "149.90",
+          "price": "120.90",
           "grams": 882,
           "compare_at_price": "149.90",
           "position": 1,
@@ -136099,7 +136151,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -136113,7 +136166,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 690,
           "compare_at_price": "59.90",
           "position": 1,
@@ -136206,7 +136259,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -136220,7 +136274,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 190,
           "compare_at_price": "29.90",
           "position": 1,
@@ -136259,7 +136313,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -136273,7 +136328,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 190,
           "compare_at_price": "59.90",
           "position": 1,
@@ -136366,7 +136421,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -136380,7 +136436,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 120,
           "compare_at_price": "29.90",
           "position": 1,
@@ -136525,7 +136581,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -136539,7 +136596,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "89.90",
+          "price": "74.90",
           "grams": 280,
           "compare_at_price": "89.90",
           "position": 1,
@@ -136685,7 +136742,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -136699,7 +136757,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "149.90",
+          "price": "120.90",
           "grams": 660,
           "compare_at_price": "149.90",
           "position": 1,
@@ -136844,7 +136902,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -136858,7 +136917,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "199.90",
+          "price": "160.90",
           "grams": 1100,
           "compare_at_price": "199.90",
           "position": 1,
@@ -167060,7 +167119,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -167074,7 +167134,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "149.90",
+          "price": "120.90",
           "grams": 500,
           "compare_at_price": "149.90",
           "position": 1,
@@ -167221,7 +167281,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -167235,7 +167296,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "54.90",
+          "price": "44.90",
           "grams": 250,
           "compare_at_price": "54.90",
           "position": 1,
@@ -167274,7 +167335,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -167288,7 +167350,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 250,
           "compare_at_price": "59.90",
           "position": 1,
@@ -167327,7 +167389,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -167341,7 +167404,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 250,
           "compare_at_price": "39.90",
           "position": 1,
@@ -167487,7 +167550,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -167501,7 +167565,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "51.90",
           "grams": 198,
           "compare_at_price": "59.90",
           "position": 1,
@@ -167539,7 +167603,9 @@
       "created_at": "2026-03-03T14:46:49+01:00",
       "vendor": "KSM Anime",
       "product_type": "",
-      "tags": [],
+      "tags": [
+        "sale-dezember-2026"
+      ],
       "variants": [
         {
           "id": 53420789727496,
@@ -167552,7 +167618,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "54.90",
+          "price": "44.90",
           "grams": 124,
           "compare_at_price": "54.90",
           "position": 1,
@@ -167698,7 +167764,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -167712,7 +167779,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 250,
           "compare_at_price": "34.90",
           "position": 1,
@@ -167751,7 +167818,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -167765,7 +167833,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 250,
           "compare_at_price": "59.90",
           "position": 1,
@@ -167805,7 +167873,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -167819,7 +167888,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "48.90",
           "grams": 250,
           "compare_at_price": "59.90",
           "position": 1,
@@ -168018,7 +168087,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -168032,7 +168102,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "59.90",
           "grams": 236,
           "compare_at_price": "69.90",
           "position": 1,
@@ -168135,7 +168205,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -168149,7 +168220,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "51.90",
           "grams": 0,
           "compare_at_price": "59.90",
           "position": 1,
@@ -168198,7 +168269,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -168212,7 +168284,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "69.90",
+          "price": "59.90",
           "grams": 140,
           "compare_at_price": "69.90",
           "position": 1,
@@ -218633,7 +218705,9 @@
       "created_at": "2026-07-01T16:31:02+02:00",
       "vendor": "KSM Anime",
       "product_type": "",
-      "tags": [],
+      "tags": [
+        "sale-dezember-2026"
+      ],
       "variants": [
         {
           "id": 58124901581064,
@@ -218646,7 +218720,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "119.90",
+          "price": "96.90",
           "grams": 418,
           "compare_at_price": "119.90",
           "position": 1,
@@ -222438,7 +222512,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -222452,7 +222527,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 180,
           "compare_at_price": "34.90",
           "position": 1,
@@ -222492,7 +222567,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -222506,7 +222582,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "149.90",
+          "price": "120.90",
           "grams": 873,
           "compare_at_price": "149.90",
           "position": 1,
@@ -222546,7 +222622,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -222560,7 +222637,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "22.90",
+          "price": "18.90",
           "grams": 70,
           "compare_at_price": "22.90",
           "position": 1,
@@ -222599,7 +222676,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -222613,7 +222691,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "27.90",
+          "price": "22.90",
           "grams": 110,
           "compare_at_price": "27.90",
           "position": 1,
@@ -222653,7 +222731,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -222667,7 +222746,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "79.90",
+          "price": "64.90",
           "grams": 290,
           "compare_at_price": "79.90",
           "position": 1,
@@ -222707,7 +222786,8 @@
       "product_type": "",
       "tags": [
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -222721,7 +222801,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "149.90",
+          "price": "120.90",
           "grams": 560,
           "compare_at_price": "149.90",
           "position": 1,
@@ -222760,7 +222840,8 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -222774,7 +222855,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "28.90",
           "grams": 170,
           "compare_at_price": "34.90",
           "position": 1,
