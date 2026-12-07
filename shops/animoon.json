@@ -49050,8 +49050,8 @@
         },
         {
           "id": 56790450733321,
-          "title": "Band 1 Limited Edition",
-          "option1": "Band 1 Limited Edition",
+          "title": "Band 1 Limited Edition (Vorbestellung)",
+          "option1": "Band 1 Limited Edition (Vorbestellung)",
           "option2": null,
           "option3": null,
           "sku": null,
@@ -49071,7 +49071,7 @@
               56790450733321
             ]
           },
-          "available": false,
+          "available": true,
           "price": "23.00",
           "grams": 300,
           "compare_at_price": null,
@@ -49122,7 +49122,7 @@
           "position": 1,
           "values": [
             "Band 1",
-            "Band 1 Limited Edition"
+            "Band 1 Limited Edition (Vorbestellung)"
           ]
         }
       ]
