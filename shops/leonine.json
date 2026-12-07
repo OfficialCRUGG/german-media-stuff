@@ -7928,24 +7928,24 @@
       ],
       "images": [
         {
-          "id": 39849275719733,
-          "created_at": "2026-12-04T13:26:57+01:00",
-          "position": 1,
-          "product_id": 15573830402101,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122983446902jpg-255032.jpg?v=1796387218",
-          "width": 1172,
-          "height": 1680
-        },
-        {
           "id": 39849276244021,
           "created_at": "2026-12-04T13:27:01+01:00",
-          "position": 2,
+          "position": 1,
           "product_id": 15573830402101,
           "variant_ids": [],
           "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122983446901jpg-255083.jpg?v=1796387222",
           "width": 1500,
           "height": 1915
+        },
+        {
+          "id": 39849275719733,
+          "created_at": "2026-12-04T13:26:57+01:00",
+          "position": 2,
+          "product_id": 15573830402101,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122983446902jpg-255032.jpg?v=1796387218",
+          "width": 1172,
+          "height": 1680
         }
       ],
       "options": [
@@ -16208,9 +16208,39 @@
       ],
       "images": [
         {
+          "id": 39929048924213,
+          "created_at": "2026-12-07T13:38:41+01:00",
+          "position": 1,
+          "product_id": 15503902244917,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122964187601jpg-255472.jpg?v=1796647123",
+          "width": 1607,
+          "height": 2023
+        },
+        {
+          "id": 39929049284661,
+          "created_at": "2026-12-07T13:38:45+01:00",
+          "position": 2,
+          "product_id": 15503902244917,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122964187602jpg-255523.jpg?v=1796647126",
+          "width": 1169,
+          "height": 1627
+        },
+        {
+          "id": 39929049546805,
+          "created_at": "2026-12-07T13:38:50+01:00",
+          "position": 3,
+          "product_id": 15503902244917,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122964187603jpeg-255574.jpg?v=1796647131",
+          "width": 2000,
+          "height": 2000
+        },
+        {
           "id": 39515540684853,
           "created_at": "2026-11-17T09:36:46+01:00",
-          "position": 1,
+          "position": 4,
           "product_id": 15503902244917,
           "variant_ids": [],
           "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122964187601jpg-247556.jpg?v=1794904607",
@@ -42917,7 +42947,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "49.99",
           "grams": 0,
           "compare_at_price": null,
@@ -42983,7 +43013,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "34.99",
           "grams": 0,
           "compare_at_price": null,
