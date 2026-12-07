@@ -222683,7 +222683,6 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Flow:ArtikelstatusAktiv",
         "Online",
         "sale-dezember-2026"
       ],
@@ -222698,7 +222697,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "64.90",
           "grams": 290,
           "compare_at_price": "79.90",
