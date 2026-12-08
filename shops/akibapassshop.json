@@ -200844,12 +200844,12 @@
       ],
       "images": [
         {
-          "id": 88560235446536,
-          "created_at": "2026-11-11T15:14:40+01:00",
+          "id": 89369919357192,
+          "created_at": "2026-12-08T15:58:28+01:00",
           "position": 1,
           "product_id": 12446182375688,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/demon-slave-the-chained-soldier-season-2-vol-1-blu-ray-standard-918.webp?v=1794406480",
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/demon-slave-the-chained-soldier-season-2-vol-1-blu-ray-early-bird-936.webp?v=1796741908",
           "width": 2500,
           "height": 2500
         }
@@ -200897,12 +200897,32 @@
       ],
       "images": [
         {
-          "id": 88560844636424,
-          "created_at": "2026-11-11T15:50:20+01:00",
+          "id": 89369750962440,
+          "created_at": "2026-12-08T15:45:01+01:00",
           "position": 1,
           "product_id": 12446224023816,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/demon-slave-the-chained-soldier-season-2-vol-1-limited-edition-268.webp?v=1794408620",
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/DemonSlave_S2_LE_Vol1_BD_vorab_v2.png?v=1796741106",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89369745391880,
+          "created_at": "2026-12-08T15:43:41+01:00",
+          "position": 2,
+          "product_id": 12446224023816,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/DemonSlave_S2_Vol1_BD_vorab_v1_e2e7157d-755d-464e-a100-20601bd2fe12.png?v=1796741025",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89369765839112,
+          "created_at": "2026-12-08T15:47:16+01:00",
+          "position": 3,
+          "product_id": 12446224023816,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/DemonSlave_S2_Box.png?v=1796741239",
           "width": 2500,
           "height": 2500
         }
@@ -201062,6 +201082,26 @@
           "product_id": 12446228250888,
           "variant_ids": [],
           "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/demon-slave-the-chained-soldier-season-2-limited-edition-blu-ray-878.webp?v=1794407912",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89369768657160,
+          "created_at": "2026-12-08T15:48:11+01:00",
+          "position": 2,
+          "product_id": 12446228250888,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/DemonSlave_S2_Vol1_BD_vorab_v1_263d3f32-8dfb-4598-99ea-d65b3be38c3d.png?v=1796741295",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89369768067336,
+          "created_at": "2026-12-08T15:48:01+01:00",
+          "position": 3,
+          "product_id": 12446228250888,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/DemonSlave_S2_Box_e2cf0152-d488-4f21-b847-de9e0834ab12.png?v=1796741285",
           "width": 2500,
           "height": 2500
         }
