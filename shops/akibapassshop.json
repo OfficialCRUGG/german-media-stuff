@@ -163532,14 +163532,44 @@
       ],
       "images": [
         {
-          "id": 88771403612424,
-          "created_at": "2026-11-18T15:42:44+01:00",
+          "id": 89372682223880,
+          "created_at": "2026-12-08T18:48:25+01:00",
           "position": 1,
           "product_id": 12482191196424,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-tv-serie-box-5-episoden-139-164-blu-ray-standard-130.webp?v=1795012964",
-          "width": 1024,
-          "height": 1024
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-tv-serie-box-5-episoden-139-164-blu-ray-standard-337.webp?v=1796752105",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89372684615944,
+          "created_at": "2026-12-08T18:48:38+01:00",
+          "position": 2,
+          "product_id": 12482191196424,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-tv-serie-box-5-episoden-139-164-blu-ray-standard-397.webp?v=1796752118",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89372687728904,
+          "created_at": "2026-12-08T18:48:51+01:00",
+          "position": 3,
+          "product_id": 12482191196424,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-tv-serie-box-5-episoden-139-164-blu-ray-standard-273.webp?v=1796752131",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89372689694984,
+          "created_at": "2026-12-08T18:49:03+01:00",
+          "position": 4,
+          "product_id": 12482191196424,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-tv-serie-box-5-episoden-139-164-blu-ray-standard-366.webp?v=1796752143",
+          "width": 2500,
+          "height": 2500
         }
       ],
       "options": [
@@ -163583,14 +163613,44 @@
       ],
       "images": [
         {
-          "id": 88771468624136,
-          "created_at": "2026-11-18T15:43:30+01:00",
+          "id": 89372701982984,
+          "created_at": "2026-12-08T18:50:19+01:00",
           "position": 1,
           "product_id": 12482193424648,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-tv-serie-box-5-episoden-139-164-dvd-standard-edition-496.webp?v=1795013010",
-          "width": 1024,
-          "height": 1024
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-tv-serie-box-5-episoden-139-164-dvd-standard-edition-757.webp?v=1796752219",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89372704112904,
+          "created_at": "2026-12-08T18:50:34+01:00",
+          "position": 2,
+          "product_id": 12482193424648,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-tv-serie-box-5-episoden-139-164-dvd-standard-edition-678.webp?v=1796752234",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89372709257480,
+          "created_at": "2026-12-08T18:50:47+01:00",
+          "position": 3,
+          "product_id": 12482193424648,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-tv-serie-box-5-episoden-139-164-dvd-standard-edition-881.webp?v=1796752247",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89372710764808,
+          "created_at": "2026-12-08T18:50:59+01:00",
+          "position": 4,
+          "product_id": 12482193424648,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-tv-serie-box-5-episoden-139-164-dvd-standard-edition-470.webp?v=1796752259",
+          "width": 2500,
+          "height": 2500
         }
       ],
       "options": [
@@ -185768,14 +185828,14 @@
       ],
       "images": [
         {
-          "id": 89094665502984,
-          "created_at": "2026-11-25T18:00:15+01:00",
+          "id": 89372761948424,
+          "created_at": "2026-12-08T18:56:22+01:00",
           "position": 1,
           "product_id": 12524653019400,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/arte-komplette-serie-blu-ray-gesamtausgabe-polyband-anime-652.webp?v=1795626015",
-          "width": 1024,
-          "height": 1024
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/arte-komplette-serie-blu-ray-gesamtausgabe-polyband-anime-645.webp?v=1796752582",
+          "width": 2500,
+          "height": 2500
         }
       ],
       "options": [
@@ -185921,12 +185981,22 @@
       ],
       "images": [
         {
-          "id": 89094648693000,
-          "created_at": "2026-11-25T17:58:14+01:00",
+          "id": 89372740583688,
+          "created_at": "2026-12-08T18:54:21+01:00",
           "position": 1,
           "product_id": 12524653150472,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/kill-blue-season-1-vol-1-limited-edition-sammelschuber-magnet-843.webp?v=1795625894",
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/kill-blue-season-1-vol-1-limited-edition-sammelschuber-magnet-284.webp?v=1796752461",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89372742549768,
+          "created_at": "2026-12-08T18:54:34+01:00",
+          "position": 2,
+          "product_id": 12524653150472,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/kill-blue-season-1-vol-1-limited-edition-sammelschuber-magnet-169.webp?v=1796752474",
           "width": 2500,
           "height": 2500
         }
