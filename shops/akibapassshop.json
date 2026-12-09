@@ -33119,6 +33119,7 @@
       "tags": [
         "Action",
         "Anime",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime",
         "sale-dezember-2026"
@@ -33134,7 +33135,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "3.90",
           "grams": 96,
           "compare_at_price": "24.90",
@@ -138883,7 +138884,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "29.90",
           "grams": 99,
           "compare_at_price": "43.90",
