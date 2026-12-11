@@ -97018,7 +97018,6 @@
       "tags": [
         "Bandai",
         "Figur",
-        "Flow:ArtikelstatusAktiv",
         "Online"
       ],
       "variants": [
@@ -97032,7 +97031,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "41.90",
           "grams": 0,
           "compare_at_price": "41.90",
@@ -225387,7 +225386,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "6.40",
           "grams": 150,
           "compare_at_price": "7.90",
