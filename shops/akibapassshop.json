@@ -12655,7 +12655,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "24.90",
           "grams": 110,
           "compare_at_price": "24.90",
@@ -160620,6 +160620,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -160635,7 +160637,7 @@
           "featured_image": null,
           "available": true,
           "price": "59.90",
-          "grams": 0,
+          "grams": 340,
           "compare_at_price": "59.90",
           "position": 1,
           "product_id": 12205911998728,
@@ -160718,7 +160720,7 @@
           "featured_image": null,
           "available": true,
           "price": "49.90",
-          "grams": 0,
+          "grams": 390,
           "compare_at_price": "49.90",
           "position": 1,
           "product_id": 12205914521864,
@@ -162421,6 +162423,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -162436,7 +162440,7 @@
           "featured_image": null,
           "available": true,
           "price": "69.90",
-          "grams": 229,
+          "grams": 230,
           "compare_at_price": "69.90",
           "position": 1,
           "product_id": 12320751583496,
@@ -162504,8 +162508,6 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
-        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -162519,9 +162521,9 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "62.90",
-          "grams": 230,
+          "grams": 240,
           "compare_at_price": "62.90",
           "position": 1,
           "product_id": 12320751616264,
