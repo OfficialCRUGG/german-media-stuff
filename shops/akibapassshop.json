@@ -202996,6 +202996,57 @@
       ]
     },
     {
+      "id": 12574494195976,
+      "title": "Burst Angel - Die komplette Serie (Blu-ray)",
+      "handle": "burst-angel-die-komplette-serie-blu-ray",
+      "published_at": "2026-12-11T13:37:11+01:00",
+      "created_at": "2026-12-11T13:10:09+01:00",
+      "vendor": "KSM Anime",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 59896290312456,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "26ksm052",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "59.90",
+          "grams": 0,
+          "compare_at_price": "59.90",
+          "position": 1,
+          "product_id": 12574494195976,
+          "created_at": "2026-12-11T13:10:09+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 89475380445448,
+          "created_at": "2026-12-11T13:58:14+01:00",
+          "position": 1,
+          "product_id": 12574494195976,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/burst-angel-komplette-serie-blu-ray-standard-edition-ksm-anime-443.webp?v=1796993894",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
       "id": 10261324726536,
       "title": "By the Grace of the Gods - Sammelschuber (Blu-ray)",
       "handle": "by-the-grace-of-the-gods-sammelschuber-bd",
@@ -204322,6 +204373,57 @@
           "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/chainsaw-man-staffel-1-gesamtausgabe-bundle-vol-1-2-dvd-134.webp?v=1786005785",
           "width": 2500,
           "height": 2500
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12574502813960,
+      "title": "Cyborg 009: Call of Justice - inkl. 009 Re:Cyborg (Blu-ray)",
+      "handle": "cyborg-009-call-of-justice-inkl-009-re-cyborg-blu-ray",
+      "published_at": "2026-12-11T13:37:11+01:00",
+      "created_at": "2026-12-11T13:12:43+01:00",
+      "vendor": "KSM Anime",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 59896305058056,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "26ksm053",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "49.90",
+          "grams": 0,
+          "compare_at_price": "49.90",
+          "position": 1,
+          "product_id": 12574502813960,
+          "created_at": "2026-12-11T13:12:43+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 89475422486792,
+          "created_at": "2026-12-11T14:00:17+01:00",
+          "position": 1,
+          "product_id": 12574502813960,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/cyborg-009-call-of-justice-inkl-009-re-cyborg-blu-ray-standard-511.webp?v=1796994017",
+          "width": 1024,
+          "height": 1024
         }
       ],
       "options": [
@@ -230586,6 +230688,57 @@
       ]
     },
     {
+      "id": 12574511038728,
+      "title": "Petals of Reincarnation (Blu-ray)",
+      "handle": "petals-of-reincarnation-blu-ray",
+      "published_at": "2026-12-11T13:37:11+01:00",
+      "created_at": "2026-12-11T13:14:38+01:00",
+      "vendor": "KSM Anime",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 59896321769736,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "26ksm054",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "79.90",
+          "grams": 0,
+          "compare_at_price": "79.90",
+          "position": 1,
+          "product_id": 12574511038728,
+          "created_at": "2026-12-11T13:14:38+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 89475130982664,
+          "created_at": "2026-12-11T13:46:16+01:00",
+          "position": 1,
+          "product_id": 12574511038728,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/petals-of-reincarnation-blu-ray-standard-edition-ksm-anime-163.webp?v=1796993176",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
       "id": 10261388296456,
       "title": "Pokémon 1 & 2 - 2-Movie-Box (DVD)",
       "handle": "pokemon-der-film-pokemon-2-2-movie-box-dvd",
@@ -231791,6 +231944,108 @@
           "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/shin-chan-serie-vol-15-dvd-standard-edition-film-fernseh-dvds-833.webp?v=1786089290",
           "width": 2500,
           "height": 2500
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12574414438664,
+      "title": "SHIN CHAN - Die Serie - Vol. 17 (DVD)",
+      "handle": "shin-chan-die-serie-vol-17-dvd",
+      "published_at": "2026-12-11T13:37:12+01:00",
+      "created_at": "2026-12-11T12:47:09+01:00",
+      "vendor": "polyband anime",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 59896152359176,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "26pol061",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "15.90",
+          "grams": 90,
+          "compare_at_price": "15.90",
+          "position": 1,
+          "product_id": 12574414438664,
+          "created_at": "2026-12-11T12:47:09+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 89475255763208,
+          "created_at": "2026-12-11T13:52:17+01:00",
+          "position": 1,
+          "product_id": 12574414438664,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/shin-chan-serie-vol-17-dvd-standard-edition-polyband-anime-188.webp?v=1796993537",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12574533386504,
+      "title": "Snowball Earth - Season 1 - Gesamtausgabe (Blu-ray)",
+      "handle": "snowball-earth-season-1-snowball-earth-blu-ray",
+      "published_at": "2026-12-11T13:37:11+01:00",
+      "created_at": "2026-12-11T13:21:10+01:00",
+      "vendor": "KSM Anime",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 59896364925192,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "26ksm055",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "59.90",
+          "grams": 0,
+          "compare_at_price": "59.90",
+          "position": 1,
+          "product_id": 12574533386504,
+          "created_at": "2026-12-11T13:21:10+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 89475295805704,
+          "created_at": "2026-12-11T13:54:13+01:00",
+          "position": 1,
+          "product_id": 12574533386504,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/snowball-earth-season-1-gesamtausgabe-blu-ray-standard-edition-ksm-927.webp?v=1796993653",
+          "width": 1024,
+          "height": 1024
         }
       ],
       "options": [
