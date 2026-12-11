@@ -12642,7 +12642,8 @@
         "Anime",
         "Drama",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -12656,7 +12657,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 110,
           "compare_at_price": "24.90",
           "position": 1,
@@ -12755,6 +12756,7 @@
         "Anime",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -12769,7 +12771,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 180,
           "compare_at_price": "24.90",
           "position": 1,
@@ -12808,7 +12810,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -12822,7 +12825,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 90,
           "compare_at_price": "24.90",
           "position": 1,
@@ -12861,7 +12864,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -12875,7 +12879,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "20.90",
           "grams": 90,
           "compare_at_price": "24.90",
           "position": 1,
@@ -12967,7 +12971,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -12981,7 +12986,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "12.90",
+          "price": "9.90",
           "grams": 100,
           "compare_at_price": "12.90",
           "position": 1,
@@ -13023,7 +13028,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13037,7 +13043,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "14.90",
+          "price": "11.90",
           "grams": 0,
           "compare_at_price": "14.90",
           "position": 1,
@@ -13132,7 +13138,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13146,7 +13153,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "12.90",
+          "price": "9.90",
           "grams": 100,
           "compare_at_price": "12.90",
           "position": 1,
@@ -13185,7 +13192,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13199,7 +13207,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "10.90",
+          "price": "8.40",
           "grams": 120,
           "compare_at_price": "10.90",
           "position": 1,
@@ -13239,7 +13247,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13253,7 +13262,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "9.90",
           "grams": 100,
           "compare_at_price": "12.90",
           "position": 1,
@@ -13345,7 +13354,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13359,7 +13369,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "13.90",
+          "price": "10.90",
           "grams": 100,
           "compare_at_price": "13.90",
           "position": 1,
@@ -13451,7 +13461,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13465,7 +13476,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 100,
           "compare_at_price": "15.90",
           "position": 1,
@@ -13504,7 +13515,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13518,7 +13530,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 120,
           "compare_at_price": "15.90",
           "position": 1,
@@ -13557,7 +13569,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13571,7 +13584,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "17.90",
+          "price": "13.90",
           "grams": 100,
           "compare_at_price": "17.90",
           "position": 1,
@@ -13610,7 +13623,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13624,7 +13638,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "10.90",
+          "price": "8.40",
           "grams": 120,
           "compare_at_price": "10.90",
           "position": 1,
@@ -13667,7 +13681,8 @@
         "Flow:ArtikelstatusAktiv",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13681,7 +13696,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "13.90",
+          "price": "10.90",
           "grams": 0,
           "compare_at_price": "13.90",
           "position": 1,
@@ -13720,7 +13735,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13734,7 +13750,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "10.90",
+          "price": "8.40",
           "grams": 120,
           "compare_at_price": "10.90",
           "position": 1,
@@ -13774,7 +13790,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13788,7 +13805,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "13.90",
+          "price": "10.90",
           "grams": 100,
           "compare_at_price": "13.90",
           "position": 1,
@@ -13827,7 +13844,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13841,7 +13859,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "10.90",
+          "price": "8.40",
           "grams": 120,
           "compare_at_price": "10.90",
           "position": 1,
@@ -13883,7 +13901,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -13897,7 +13916,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "13.90",
+          "price": "10.90",
           "grams": 0,
           "compare_at_price": "13.90",
           "position": 1,
@@ -14051,6 +14070,7 @@
         "Anime",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -14065,7 +14085,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 330,
           "compare_at_price": "49.90",
           "position": 1,
@@ -14104,7 +14124,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -14118,7 +14139,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "10.90",
+          "price": "8.40",
           "grams": 120,
           "compare_at_price": "10.90",
           "position": 1,
@@ -14160,7 +14181,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -14174,7 +14196,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "13.90",
+          "price": "10.90",
           "grams": 0,
           "compare_at_price": "13.90",
           "position": 1,
@@ -14316,7 +14338,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -14330,7 +14353,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "10.90",
+          "price": "8.40",
           "grams": 120,
           "compare_at_price": "10.90",
           "position": 1,
@@ -14369,7 +14392,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -14383,7 +14407,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "13.90",
+          "price": "10.90",
           "grams": 100,
           "compare_at_price": "13.90",
           "position": 1,
@@ -14475,7 +14499,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -14489,7 +14514,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "13.90",
+          "price": "10.90",
           "grams": 100,
           "compare_at_price": "13.90",
           "position": 1,
@@ -14654,7 +14679,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -14668,7 +14694,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "32.90",
+          "price": "26.90",
           "grams": 140,
           "compare_at_price": "32.90",
           "position": 1,
@@ -14960,7 +14986,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -14974,7 +15001,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "13.90",
+          "price": "10.90",
           "grams": 100,
           "compare_at_price": "13.90",
           "position": 1,
@@ -15078,7 +15105,8 @@
       "product_type": "",
       "tags": [
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -15092,7 +15120,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "23.90",
+          "price": "19.90",
           "grams": 120,
           "compare_at_price": "23.90",
           "position": 1,
@@ -15142,7 +15170,8 @@
       "product_type": "",
       "tags": [
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -15156,7 +15185,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "32.90",
+          "price": "24.90",
           "grams": 260,
           "compare_at_price": "32.90",
           "position": 1,
@@ -15196,7 +15225,8 @@
       "product_type": "",
       "tags": [
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -15210,7 +15240,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "12.90",
+          "price": "9.90",
           "grams": 120,
           "compare_at_price": "12.90",
           "position": 1,
@@ -15305,7 +15335,8 @@
       "product_type": "",
       "tags": [
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -15319,7 +15350,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "9.90",
           "grams": 120,
           "compare_at_price": "12.90",
           "position": 1,
@@ -15413,7 +15444,8 @@
       "product_type": "",
       "tags": [
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -15427,7 +15459,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "32.90",
           "grams": 260,
           "compare_at_price": "42.90",
           "position": 1,
@@ -15523,7 +15555,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -15537,7 +15570,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "32.90",
           "grams": 0,
           "compare_at_price": "42.90",
           "position": 1,
@@ -15968,7 +16001,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -15982,7 +16016,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "32.90",
+          "price": "24.90",
           "grams": 0,
           "compare_at_price": "32.90",
           "position": 1,
@@ -16024,7 +16058,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -16038,7 +16073,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "9.90",
           "grams": 0,
           "compare_at_price": "12.90",
           "position": 1,
@@ -16077,7 +16112,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -16091,7 +16127,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 100,
           "compare_at_price": "15.90",
           "position": 1,
@@ -16130,7 +16166,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -16144,7 +16181,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "30.90",
           "grams": 260,
           "compare_at_price": "39.90",
           "position": 1,
@@ -44675,7 +44712,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -44689,7 +44727,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "26.90",
           "grams": 260,
           "compare_at_price": "34.90",
           "position": 1,
@@ -45944,7 +45982,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -45958,7 +45997,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "30.90",
           "grams": 260,
           "compare_at_price": "39.90",
           "position": 1,
@@ -45997,7 +46036,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -46011,7 +46051,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "30.90",
           "grams": 260,
           "compare_at_price": "39.90",
           "position": 1,
@@ -46050,7 +46090,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -46064,7 +46105,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "30.90",
           "grams": 260,
           "compare_at_price": "39.90",
           "position": 1,
@@ -46547,7 +46588,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -46561,7 +46603,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "35.90",
+          "price": "28.90",
           "grams": 120,
           "compare_at_price": "35.90",
           "position": 1,
@@ -46938,7 +46980,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -46952,7 +46995,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "30.90",
           "grams": 260,
           "compare_at_price": "39.90",
           "position": 1,
@@ -47409,7 +47452,8 @@
         "Action",
         "Anime",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -47423,7 +47467,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "33.90",
           "grams": 170,
           "compare_at_price": "39.90",
           "position": 1,
@@ -58538,6 +58582,7 @@
         "Drama",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -58552,7 +58597,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "41.90",
+          "price": "33.90",
           "grams": 220,
           "compare_at_price": "41.90",
           "position": 1,
@@ -59274,7 +59319,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -59288,7 +59334,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "30.90",
           "grams": 260,
           "compare_at_price": "39.90",
           "position": 1,
@@ -59660,7 +59706,8 @@
       "product_type": "",
       "tags": [
         "Dauersale",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -59674,7 +59721,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "34.90",
+          "price": "30.90",
           "grams": 0,
           "compare_at_price": "39.90",
           "position": 1,
@@ -61106,7 +61153,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -61120,7 +61168,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "39.90",
+          "price": "30.90",
           "grams": 0,
           "compare_at_price": "39.90",
           "position": 1,
@@ -73129,6 +73177,7 @@
         "Fantasy",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -73143,7 +73192,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 90,
           "compare_at_price": "49.90",
           "position": 1,
@@ -73216,6 +73265,7 @@
         "Fantasy",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -73230,7 +73280,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "44.90",
+          "price": "36.90",
           "grams": 0,
           "compare_at_price": "44.90",
           "position": 1,
@@ -75140,7 +75190,8 @@
         "Action",
         "Anime",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -75154,7 +75205,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "35.90",
+          "price": "28.90",
           "grams": 0,
           "compare_at_price": "35.90",
           "position": 1,
@@ -79524,7 +79575,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -79538,7 +79590,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "9.90",
           "grams": 0,
           "compare_at_price": "12.90",
           "position": 1,
@@ -79580,7 +79632,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -79594,9 +79647,9 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 200,
-          "compare_at_price": "15.40",
+          "compare_at_price": "15.90",
           "position": 1,
           "product_id": 10261442003208,
           "created_at": "2025-05-28T15:54:57+02:00"
@@ -80257,7 +80310,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -80271,7 +80325,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "39.90",
+          "price": "30.90",
           "grams": 250,
           "compare_at_price": "39.90",
           "position": 1,
@@ -80369,7 +80423,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -80383,7 +80438,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "22.90",
           "grams": 160,
           "compare_at_price": "29.90",
           "position": 1,
@@ -81133,7 +81188,8 @@
         "Anime",
         "Historical",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -81147,7 +81203,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "44.90",
+          "price": "36.90",
           "grams": 200,
           "compare_at_price": "44.90",
           "position": 1,
@@ -81199,7 +81255,8 @@
         "Anime",
         "Historical",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -81213,7 +81270,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "33.90",
           "grams": 200,
           "compare_at_price": "39.90",
           "position": 1,
@@ -86669,7 +86726,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -86683,7 +86741,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "30.90",
           "grams": 250,
           "compare_at_price": "39.90",
           "position": 1,
@@ -87124,6 +87182,7 @@
         "Drama",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -87138,7 +87197,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "129.90",
+          "price": "104.90",
           "grams": 220,
           "compare_at_price": "129.90",
           "position": 1,
@@ -87247,6 +87306,7 @@
         "Anime",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -87261,7 +87321,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "25.90",
+          "price": "20.90",
           "grams": 220,
           "compare_at_price": "25.90",
           "position": 1,
@@ -87303,7 +87363,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -87317,7 +87378,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "22.90",
           "grams": 0,
           "compare_at_price": "29.90",
           "position": 1,
@@ -87413,6 +87474,7 @@
         "Frisch eingetroffen",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -87427,7 +87489,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 220,
           "compare_at_price": "39.90",
           "position": 1,
@@ -87479,6 +87541,7 @@
         "Anime",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -87493,7 +87556,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "25.90",
+          "price": "20.90",
           "grams": 220,
           "compare_at_price": "25.90",
           "position": 1,
@@ -87648,7 +87711,8 @@
         "Anime",
         "Frisch eingetroffen",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -87662,7 +87726,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "25.90",
+          "price": "20.90",
           "grams": 200,
           "compare_at_price": "25.90",
           "position": 1,
@@ -90304,7 +90368,8 @@
         "Action",
         "Anime",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -90318,7 +90383,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 250,
           "compare_at_price": "49.90",
           "position": 1,
@@ -90380,7 +90445,8 @@
         "Action",
         "Anime",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -90394,7 +90460,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "41.90",
+          "price": "33.90",
           "grams": 260,
           "compare_at_price": "41.90",
           "position": 1,
@@ -90456,7 +90522,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -90470,9 +90537,9 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "14.90",
+          "price": "11.90",
           "grams": 90,
-          "compare_at_price": "15.90",
+          "compare_at_price": "14.90",
           "position": 1,
           "product_id": 10261489615112,
           "created_at": "2025-05-28T16:10:03+02:00"
@@ -90512,7 +90579,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -90526,7 +90594,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "14.90",
+          "price": "11.90",
           "grams": 90,
           "compare_at_price": "14.90",
           "position": 1,
@@ -140955,7 +141023,8 @@
         "Action",
         "Anime",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -140969,7 +141038,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "41.90",
+          "price": "33.90",
           "grams": 130,
           "compare_at_price": "41.90",
           "position": 1,
@@ -141133,6 +141202,7 @@
         "Anime",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -141147,7 +141217,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 110,
           "compare_at_price": "15.90",
           "position": 1,
@@ -141189,6 +141259,7 @@
         "Anime",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Sammelschuber",
         "Slice-of-Life"
       ],
@@ -141204,7 +141275,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "34.90",
           "grams": 130,
           "compare_at_price": "42.90",
           "position": 1,
@@ -141303,6 +141374,7 @@
         "Anime",
         "Online",
         "polyband anime",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -141317,7 +141389,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 0,
           "compare_at_price": "15.90",
           "position": 1,
@@ -141359,7 +141431,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -141373,7 +141446,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "30.90",
           "grams": 0,
           "compare_at_price": "39.90",
           "position": 1,
@@ -141415,7 +141488,8 @@
         "Anime",
         "Online",
         "Pokémon",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -141429,7 +141503,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "9.90",
           "grams": 90,
           "compare_at_price": "12.90",
           "position": 1,
@@ -141752,7 +141826,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -141766,7 +141841,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 90,
           "compare_at_price": "39.90",
           "position": 1,
@@ -141818,7 +141893,8 @@
         "Anime",
         "Frisch eingetroffen",
         "Online",
-        "Polyband Anime"
+        "Polyband Anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -141832,7 +141908,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "34.90",
           "grams": 260,
           "compare_at_price": "42.90",
           "position": 1,
@@ -141903,7 +141979,8 @@
       "tags": [
         "Anime",
         "Online",
-        "Polyband Anime"
+        "Polyband Anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -141917,7 +141994,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 260,
           "compare_at_price": "39.90",
           "position": 1,
@@ -141989,7 +142066,8 @@
         "Anime",
         "Frisch eingetroffen",
         "Online",
-        "Polyband Anime"
+        "Polyband Anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -142003,7 +142081,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "34.90",
           "grams": 170,
           "compare_at_price": "42.90",
           "position": 1,
@@ -142084,7 +142162,8 @@
       "tags": [
         "Anime",
         "Online",
-        "Polyband Anime"
+        "Polyband Anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -142098,7 +142177,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 170,
           "compare_at_price": "39.90",
           "position": 1,
@@ -142180,7 +142259,8 @@
         "Anime",
         "Frisch eingetroffen",
         "Online",
-        "Polyband Anime"
+        "Polyband Anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -142194,7 +142274,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "42.90",
+          "price": "34.90",
           "grams": 210,
           "compare_at_price": "42.90",
           "position": 1,
@@ -142275,7 +142355,8 @@
       "tags": [
         "Anime",
         "Online",
-        "Polyband Anime"
+        "Polyband Anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -142289,7 +142370,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 210,
           "compare_at_price": "39.90",
           "position": 1,
@@ -142368,7 +142449,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -142382,7 +142464,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 90,
           "compare_at_price": "15.90",
           "position": 1,
@@ -142635,7 +142717,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -142649,7 +142732,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 90,
           "compare_at_price": "15.90",
           "position": 1,
@@ -142688,7 +142771,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -142702,7 +142786,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "22.90",
           "grams": 0,
           "compare_at_price": "29.90",
           "position": 1,
@@ -142954,7 +143038,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -142968,7 +143053,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 0,
           "compare_at_price": "19.90",
           "position": 1,
@@ -143017,7 +143102,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -143031,7 +143117,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "22.90",
+          "price": "18.90",
           "grams": 0,
           "compare_at_price": "22.90",
           "position": 1,
@@ -143080,7 +143166,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -143094,7 +143181,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 0,
           "compare_at_price": "19.90",
           "position": 1,
@@ -143133,7 +143220,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -143147,7 +143235,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "22.90",
+          "price": "18.90",
           "grams": 140,
           "compare_at_price": "22.90",
           "position": 1,
@@ -143270,7 +143358,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -143284,7 +143373,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "99.90",
+          "price": "80.90",
           "grams": 570,
           "compare_at_price": "99.90",
           "position": 1,
@@ -143344,7 +143433,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -143358,7 +143448,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 90,
           "compare_at_price": "15.90",
           "position": 1,
@@ -143507,7 +143597,8 @@
       "tags": [
         "Flow:ArtikelstatusAktiv",
         "Frisch eingetroffen",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -143521,7 +143612,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 170,
           "compare_at_price": "49.90",
           "position": 1,
@@ -143840,7 +143931,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -143854,7 +143946,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 0,
           "compare_at_price": "15.90",
           "position": 1,
@@ -143895,7 +143987,8 @@
       "tags": [
         "Anime",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -143909,7 +144002,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 90,
           "compare_at_price": "15.90",
           "position": 1,
@@ -144006,7 +144099,8 @@
         "Anime",
         "Flow:ArtikelstatusAktiv",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -144020,7 +144114,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "34.90",
           "grams": 170,
           "compare_at_price": "42.90",
           "position": 1,
@@ -144061,7 +144155,8 @@
       "tags": [
         "Anime",
         "Online",
-        "polyband anime"
+        "polyband anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -144075,7 +144170,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 100,
           "compare_at_price": "19.90",
           "position": 1,
@@ -144199,6 +144294,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -144213,7 +144309,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "10.90",
           "grams": 110,
           "compare_at_price": "12.90",
           "position": 1,
@@ -144347,6 +144443,7 @@
       "product_type": "",
       "tags": [
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -144361,7 +144458,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "14.90",
+          "price": "12.90",
           "grams": 150,
           "compare_at_price": "14.90",
           "position": 1,
@@ -146215,7 +146312,8 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -146229,7 +146327,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 200,
           "compare_at_price": "19.90",
           "position": 1,
@@ -146989,7 +147087,8 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -147003,7 +147102,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "22.90",
+          "price": "18.90",
           "grams": 0,
           "compare_at_price": "22.90",
           "position": 1,
@@ -147944,7 +148043,8 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -147958,7 +148058,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "36.90",
+          "price": "24.90",
           "grams": 0,
           "compare_at_price": "36.90",
           "position": 1,
@@ -149591,7 +149691,8 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -149605,7 +149706,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "9.90",
+          "price": "8.40",
           "grams": 200,
           "compare_at_price": "9.90",
           "position": 1,
@@ -153308,7 +153409,8 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -153322,7 +153424,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "21.90",
+          "price": "15.90",
           "grams": 0,
           "compare_at_price": "21.90",
           "position": 1,
@@ -176036,8 +176138,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176051,7 +176152,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176100,8 +176201,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176115,7 +176215,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176164,8 +176264,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176179,7 +176278,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176228,8 +176327,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176243,7 +176341,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176292,8 +176390,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176307,7 +176404,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176356,8 +176453,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176371,7 +176467,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176420,8 +176516,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176435,7 +176530,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176484,8 +176579,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176499,7 +176593,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176548,8 +176642,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176563,7 +176656,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176612,8 +176705,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176627,7 +176719,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176676,8 +176768,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176691,7 +176782,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176740,8 +176831,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176755,7 +176845,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -176804,8 +176894,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176819,7 +176908,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "19.90",
           "grams": 120,
           "compare_at_price": "19.90",
           "position": 1,
@@ -176858,8 +176947,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -176873,7 +176961,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "19.90",
           "grams": 120,
           "compare_at_price": "19.90",
           "position": 1,
@@ -177098,8 +177186,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -177113,7 +177200,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -177162,8 +177249,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -177177,7 +177263,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -177533,8 +177619,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -177548,7 +177633,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "11.90",
+          "price": "14.90",
           "grams": 0,
           "compare_at_price": "14.90",
           "position": 1,
@@ -178660,8 +178745,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -178675,7 +178759,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -178764,8 +178848,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -178779,7 +178862,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -178868,8 +178951,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -178883,7 +178965,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -178982,8 +179064,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -178997,7 +179078,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -179086,8 +179167,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -179101,7 +179181,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -179190,8 +179270,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -179205,7 +179284,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "3.90",
+          "price": "4.90",
           "grams": 150,
           "compare_at_price": "4.90",
           "position": 1,
@@ -179264,8 +179343,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -179279,7 +179357,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -179318,8 +179396,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -179333,7 +179410,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -179374,7 +179451,6 @@
       "tags": [
         "AnimagiC2026",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -179389,7 +179465,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "19.90",
           "grams": 140,
           "compare_at_price": "19.90",
           "position": 1,
@@ -179438,8 +179514,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -179453,7 +179528,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 0,
           "compare_at_price": "9.90",
           "position": 1,
@@ -179492,8 +179567,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -179507,7 +179581,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 0,
           "compare_at_price": "9.90",
           "position": 1,
@@ -179546,8 +179620,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -179561,7 +179634,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -179600,8 +179673,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -179615,7 +179687,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -179654,8 +179726,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -179669,7 +179740,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -181132,8 +181203,7 @@
       "product_type": "",
       "tags": [
         "Highlight",
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -181147,7 +181217,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "59.90",
           "grams": 300,
           "compare_at_price": "59.90",
           "position": 1,
@@ -183253,7 +183323,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -183267,7 +183338,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 190,
           "compare_at_price": "29.90",
           "position": 1,
@@ -183423,7 +183494,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -183437,7 +183509,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "31.90",
+          "price": "25.90",
           "grams": 220,
           "compare_at_price": "31.90",
           "position": 1,
@@ -183478,6 +183550,7 @@
       "tags": [
         "Anime",
         "Online",
+        "sale-dezember-2026",
         "Slice-of-Life"
       ],
       "variants": [
@@ -183492,7 +183565,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 90,
           "compare_at_price": "15.90",
           "position": 1,
@@ -183531,7 +183604,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -183545,7 +183619,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "45.90",
           "grams": 260,
           "compare_at_price": "59.90",
           "position": 1,
@@ -183584,7 +183658,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -183598,7 +183673,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 0,
           "compare_at_price": "15.90",
           "position": 1,
@@ -183638,7 +183713,8 @@
       "product_type": "",
       "tags": [
         "Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -183652,7 +183728,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "34.90",
           "grams": 170,
           "compare_at_price": "42.90",
           "position": 1,
@@ -183692,7 +183768,8 @@
       "product_type": "",
       "tags": [
         "Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -183706,7 +183783,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "18.90",
+          "price": "14.90",
           "grams": 0,
           "compare_at_price": "18.90",
           "position": 1,
@@ -183746,7 +183823,8 @@
       "product_type": "",
       "tags": [
         "Anime",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -183760,7 +183838,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "68.90",
+          "price": "55.90",
           "grams": 0,
           "compare_at_price": "68.90",
           "position": 1,
@@ -183811,7 +183889,8 @@
       "tags": [
         "Anime",
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -183825,7 +183904,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "34.90",
           "grams": 0,
           "compare_at_price": "42.90",
           "position": 1,
@@ -183866,7 +183945,8 @@
       "tags": [
         "Anime",
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -183880,7 +183960,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "34.90",
           "grams": 103,
           "compare_at_price": "42.90",
           "position": 1,
@@ -183920,7 +184000,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -183934,7 +184015,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "34.90",
           "grams": 0,
           "compare_at_price": "42.90",
           "position": 1,
@@ -183993,7 +184074,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -184007,7 +184089,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 170,
           "compare_at_price": "39.90",
           "position": 1,
@@ -184139,7 +184221,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -184153,7 +184236,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "26.90",
+          "price": "21.90",
           "grams": 0,
           "compare_at_price": "26.90",
           "position": 1,
@@ -184212,7 +184295,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -184226,7 +184310,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 0,
           "compare_at_price": "15.90",
           "position": 1,
@@ -184266,7 +184350,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -184280,7 +184365,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "21.90",
+          "price": "17.90",
           "grams": 100,
           "compare_at_price": "21.90",
           "position": 1,
@@ -184382,7 +184467,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -184396,7 +184482,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 0,
           "compare_at_price": "15.90",
           "position": 1,
@@ -184488,7 +184574,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -184502,7 +184589,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "74.90",
+          "price": "60.90",
           "grams": 194,
           "compare_at_price": "74.90",
           "position": 1,
@@ -184595,7 +184682,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -184609,7 +184697,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "43.90",
+          "price": "35.90",
           "grams": 139,
           "compare_at_price": "43.90",
           "position": 1,
@@ -184648,7 +184736,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -184662,7 +184751,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "12.90",
           "grams": 85,
           "compare_at_price": "15.90",
           "position": 1,
@@ -184701,7 +184790,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -184715,7 +184805,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "44.90",
+          "price": "36.90",
           "grams": 129,
           "compare_at_price": "44.90",
           "position": 1,
@@ -184753,7 +184843,9 @@
       "created_at": "2026-06-17T09:57:51+02:00",
       "vendor": "polyband anime",
       "product_type": "",
-      "tags": [],
+      "tags": [
+        "sale-dezember-2026"
+      ],
       "variants": [
         {
           "id": 58040397037832,
@@ -184766,7 +184858,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "36.90",
           "grams": 100,
           "compare_at_price": "42.90",
           "position": 1,
@@ -184855,7 +184947,9 @@
       "created_at": "2026-06-23T11:11:11+02:00",
       "vendor": "polyband anime",
       "product_type": "",
-      "tags": [],
+      "tags": [
+        "sale-dezember-2026"
+      ],
       "variants": [
         {
           "id": 58078089642248,
@@ -184868,7 +184962,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "54.90",
+          "price": "44.90",
           "grams": 400,
           "compare_at_price": "54.90",
           "position": 1,
@@ -187812,7 +187906,8 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -187826,7 +187921,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "17.90",
           "grams": 0,
           "compare_at_price": "19.90",
           "position": 1,
@@ -187865,7 +187960,8 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -187879,7 +187975,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "17.90",
           "grams": 0,
           "compare_at_price": "19.90",
           "position": 1,
@@ -204441,7 +204537,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -204455,7 +204552,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "42.90",
+          "price": "34.90",
           "grams": 140,
           "compare_at_price": "42.90",
           "position": 1,
@@ -204524,7 +204621,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -204538,7 +204636,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "32.90",
           "grams": 0,
           "compare_at_price": "39.90",
           "position": 1,
@@ -204680,7 +204778,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -204694,7 +204793,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "34.90",
           "grams": 205,
           "compare_at_price": "39.90",
           "position": 1,
@@ -221647,7 +221746,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -221661,7 +221761,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "12.90",
           "grams": 300,
           "compare_at_price": "14.90",
           "position": 1,
@@ -225372,7 +225472,6 @@
       "tags": [
         "AnimagiC-Merch",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -225387,7 +225486,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "6.40",
+          "price": "7.90",
           "grams": 150,
           "compare_at_price": "7.90",
           "position": 1,
@@ -229631,7 +229730,6 @@
       "tags": [
         "Flow:ArtikelstatusAktiv",
         "Online",
-        "sale-dezember-2026",
         "Wallscroll",
         "Wandbanner"
       ],
@@ -229647,7 +229745,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "15.90",
+          "price": "19.90",
           "grams": 190,
           "compare_at_price": "19.90",
           "position": 1,
@@ -230849,7 +230947,8 @@
       "vendor": "Polyband",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -230863,9 +230962,9 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "24.90",
+          "price": "15.90",
           "grams": 0,
-          "compare_at_price": "26.90",
+          "compare_at_price": "21.00",
           "position": 1,
           "product_id": 10261388329224,
           "created_at": "2025-05-28T15:36:35+02:00"
@@ -231904,7 +232003,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -231918,7 +232018,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "49.90",
+          "price": "40.90",
           "grams": 0,
           "compare_at_price": "49.90",
           "position": 1,
