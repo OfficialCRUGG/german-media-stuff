@@ -82786,6 +82786,7 @@
       "tags": [
         "Anime",
         "Crunchyroll",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime",
         "Online",
         "Shounen"
@@ -82801,7 +82802,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "64.90",
           "grams": 320,
           "compare_at_price": "64.90",
@@ -161954,6 +161955,7 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -161967,7 +161969,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "44.90",
           "grams": 222,
           "compare_at_price": "44.90",
@@ -185345,6 +185347,8 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -185360,7 +185364,7 @@
           "featured_image": null,
           "available": true,
           "price": "19.90",
-          "grams": 0,
+          "grams": 140,
           "compare_at_price": "19.90",
           "position": 1,
           "product_id": 12310470033672,
@@ -185984,7 +185988,9 @@
       "created_at": "2026-11-25T16:38:56+01:00",
       "vendor": "polyband anime",
       "product_type": "",
-      "tags": [],
+      "tags": [
+        "Flow:ReleaseInfoOffen"
+      ],
       "variants": [
         {
           "id": 59683827089672,
@@ -186045,7 +186051,9 @@
       "created_at": "2026-11-25T16:38:56+01:00",
       "vendor": "polyband anime",
       "product_type": "",
-      "tags": [],
+      "tags": [
+        "Flow:ReleaseInfoOffen"
+      ],
       "variants": [
         {
           "id": 59683827056904,
