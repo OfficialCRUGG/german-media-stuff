@@ -169110,7 +169110,6 @@
       "vendor": "KSM Anime",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
@@ -229286,7 +229285,9 @@
       "created_at": "2026-05-11T17:20:32+02:00",
       "vendor": "Sakami Merchandise",
       "product_type": "",
-      "tags": [],
+      "tags": [
+        "sale-dezember-2026"
+      ],
       "variants": [
         {
           "id": 57802956865800,
@@ -229299,7 +229300,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "16.90",
           "grams": 0,
           "compare_at_price": "19.90",
           "position": 1,
