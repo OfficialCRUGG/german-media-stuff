@@ -144097,7 +144097,6 @@
       "product_type": "",
       "tags": [
         "Anime",
-        "Flow:ArtikelstatusAktiv",
         "Online",
         "polyband anime",
         "sale-dezember-2026"
@@ -144113,7 +144112,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "34.90",
           "grams": 170,
           "compare_at_price": "42.90",
@@ -183724,7 +183723,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "34.90",
           "grams": 170,
           "compare_at_price": "42.90",
@@ -183885,7 +183884,6 @@
       "product_type": "",
       "tags": [
         "Anime",
-        "Flow:ArtikelstatusAktiv",
         "Online",
         "sale-dezember-2026"
       ],
@@ -183900,7 +183898,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "34.90",
           "grams": 0,
           "compare_at_price": "42.90",
@@ -184583,7 +184581,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "60.90",
           "grams": 194,
           "compare_at_price": "74.90",
@@ -185435,7 +185433,6 @@
       "vendor": "polyband anime",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
