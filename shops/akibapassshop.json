@@ -137088,7 +137088,6 @@
       "tags": [
         "Acrylaufsteller",
         "Dauersale",
-        "Flow:ArtikelstatusAktiv",
         "Online",
         "sale-dezember-2026",
         "warenpost"
@@ -137104,7 +137103,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "16.90",
           "grams": 60,
           "compare_at_price": "29.70",
