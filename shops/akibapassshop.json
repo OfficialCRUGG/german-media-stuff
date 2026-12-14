@@ -202996,14 +202996,14 @@
       ],
       "images": [
         {
-          "id": 89475380445448,
-          "created_at": "2026-12-11T13:58:14+01:00",
+          "id": 89555683082504,
+          "created_at": "2026-12-14T09:49:30+01:00",
           "position": 1,
           "product_id": 12574494195976,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/burst-angel-komplette-serie-blu-ray-standard-edition-ksm-anime-443.webp?v=1796993894",
-          "width": 1024,
-          "height": 1024
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/BurstAngel_BD.png?v=1797238172",
+          "width": 2500,
+          "height": 2500
         }
       ],
       "options": [
@@ -204386,14 +204386,14 @@
       ],
       "images": [
         {
-          "id": 89475422486792,
-          "created_at": "2026-12-11T14:00:17+01:00",
+          "id": 89555678429448,
+          "created_at": "2026-12-14T09:49:13+01:00",
           "position": 1,
           "product_id": 12574502813960,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/cyborg-009-call-of-justice-inkl-009-re-cyborg-blu-ray-standard-511.webp?v=1796994017",
-          "width": 1024,
-          "height": 1024
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/Cyborg009_BD.png?v=1797238155",
+          "width": 2500,
+          "height": 2500
         }
       ],
       "options": [
@@ -230687,14 +230687,14 @@
       ],
       "images": [
         {
-          "id": 89475130982664,
-          "created_at": "2026-12-11T13:46:16+01:00",
+          "id": 89555674431752,
+          "created_at": "2026-12-14T09:48:56+01:00",
           "position": 1,
           "product_id": 12574511038728,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/petals-of-reincarnation-blu-ray-standard-edition-ksm-anime-163.webp?v=1796993176",
-          "width": 1024,
-          "height": 1024
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/PetalsOfReincarnation_BD.png?v=1797238139",
+          "width": 2500,
+          "height": 2500
         }
       ],
       "options": [
@@ -230951,14 +230951,34 @@
       ],
       "images": [
         {
-          "id": 89480268185864,
-          "created_at": "2026-12-11T16:50:16+01:00",
+          "id": 89555927630088,
+          "created_at": "2026-12-14T10:04:23+01:00",
           "position": 1,
           "product_id": 12542056726792,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/prinzessin-mononoke-4k-limited-mediabook-edition-4k-uhd-blu-ray-304.webp?v=1797004216",
-          "width": 1024,
-          "height": 1024
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/prinzessin-mononoke-4k-limited-mediabook-edition-4k-uhd-blu-ray-269.webp?v=1797239063",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89555930546440,
+          "created_at": "2026-12-14T10:04:35+01:00",
+          "position": 2,
+          "product_id": 12542056726792,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/prinzessin-mononoke-4k-limited-mediabook-edition-4k-uhd-blu-ray-751.webp?v=1797239075",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89555932971272,
+          "created_at": "2026-12-14T10:04:48+01:00",
+          "position": 3,
+          "product_id": 12542056726792,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/prinzessin-mononoke-4k-limited-mediabook-edition-4k-uhd-blu-ray-882.webp?v=1797239088",
+          "width": 2500,
+          "height": 2500
         }
       ],
       "options": [
@@ -232058,14 +232078,14 @@
       ],
       "images": [
         {
-          "id": 89475295805704,
-          "created_at": "2026-12-11T13:54:13+01:00",
+          "id": 89555930939656,
+          "created_at": "2026-12-14T10:04:37+01:00",
           "position": 1,
           "product_id": 12574533386504,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/snowball-earth-season-1-gesamtausgabe-blu-ray-standard-edition-ksm-927.webp?v=1796993653",
-          "width": 1024,
-          "height": 1024
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/snowball-earth-season-1-gesamtausgabe-blu-ray-standard-edition-ksm-906.webp?v=1797239077",
+          "width": 2500,
+          "height": 2500
         }
       ],
       "options": [
