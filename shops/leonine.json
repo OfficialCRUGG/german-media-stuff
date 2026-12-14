@@ -33150,7 +33150,7 @@
         "4K UHD",
         "Action & Thriller",
         "Blu-ray",
-        "Neuheiten",
+        "preorder",
         "Serien"
       ],
       "variants": [
@@ -38630,7 +38630,7 @@
           "featured_image": null,
           "available": true,
           "price": "29.99",
-          "grams": 0,
+          "grams": 200,
           "compare_at_price": null,
           "position": 1,
           "product_id": 10307232170037,
@@ -38698,7 +38698,7 @@
           "featured_image": null,
           "available": false,
           "price": "34.99",
-          "grams": 0,
+          "grams": 200,
           "compare_at_price": null,
           "position": 1,
           "product_id": 10307259236405,
