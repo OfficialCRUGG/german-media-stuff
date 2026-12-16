@@ -25709,7 +25709,6 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -25724,7 +25723,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -25775,7 +25774,6 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -25790,7 +25788,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -25842,7 +25840,6 @@
         "Acrylaufsteller",
         "Auf Lager",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -25857,7 +25854,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -25908,7 +25905,6 @@
       "tags": [
         "Acrylaufsteller",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -25923,7 +25919,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -34357,8 +34353,7 @@
         "Anime",
         "Online",
         "peppermint anime",
-        "Romance",
-        "sale-dezember-2026"
+        "Romance"
       ],
       "variants": [
         {
@@ -34372,7 +34367,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "39.90",
           "grams": 100,
           "compare_at_price": "39.90",
           "position": 1,
@@ -34413,8 +34408,7 @@
       "tags": [
         "Online",
         "peppermint anime",
-        "Romance",
-        "sale-dezember-2026"
+        "Romance"
       ],
       "variants": [
         {
@@ -34428,7 +34422,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "11.90",
+          "price": "36.90",
           "grams": 190,
           "compare_at_price": "36.90",
           "position": 1,
@@ -34467,8 +34461,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -34482,7 +34475,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "12.90",
+          "price": "39.90",
           "grams": 100,
           "compare_at_price": "39.90",
           "position": 1,
@@ -34523,8 +34516,7 @@
       "tags": [
         "Online",
         "peppermint anime",
-        "Romance",
-        "sale-dezember-2026"
+        "Romance"
       ],
       "variants": [
         {
@@ -34538,7 +34530,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "11.90",
+          "price": "36.90",
           "grams": 190,
           "compare_at_price": "36.90",
           "position": 1,
@@ -140506,8 +140498,7 @@
       "product_type": "",
       "tags": [
         "AnimagiC2025",
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -140521,7 +140512,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "20.90",
+          "price": "26.90",
           "grams": 90,
           "compare_at_price": "26.90",
           "position": 1,
@@ -140561,8 +140552,7 @@
       "product_type": "",
       "tags": [
         "AnimagiC2025",
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -140576,7 +140566,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "20.90",
+          "price": "26.90",
           "grams": 90,
           "compare_at_price": "26.90",
           "position": 1,
@@ -140617,8 +140607,7 @@
       "tags": [
         "AnimagiC2025",
         "Auf Lager",
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -140632,7 +140621,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "56.90",
+          "price": "74.90",
           "grams": 447,
           "compare_at_price": "74.90",
           "position": 1,
@@ -140744,8 +140733,7 @@
         "AnimagiC2025",
         "Anime",
         "Online",
-        "peppermint anime",
-        "sale-dezember-2026"
+        "peppermint anime"
       ],
       "variants": [
         {
@@ -140759,7 +140747,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "27.90",
+          "price": "45.90",
           "grams": 140,
           "compare_at_price": "45.90",
           "position": 1,
