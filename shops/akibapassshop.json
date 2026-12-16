@@ -223,6 +223,7 @@
       "tags": [
         "Action",
         "Anime",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime"
       ],
@@ -237,7 +238,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "9.90",
           "grams": 100,
           "compare_at_price": "41.90",
@@ -335,6 +336,7 @@
       "tags": [
         "Action",
         "Anime",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime"
       ],
@@ -349,7 +351,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "9.90",
           "grams": 100,
           "compare_at_price": "41.90",
@@ -34848,6 +34850,7 @@
       "tags": [
         "Anime",
         "Drama",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime"
       ],
@@ -34862,7 +34865,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "39.90",
           "grams": 100,
           "compare_at_price": "39.90",
@@ -41729,6 +41732,7 @@
       "tags": [
         "Action",
         "Anime",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime"
       ],
@@ -41743,7 +41747,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "9.90",
           "grams": 110,
           "compare_at_price": "39.90",
@@ -70515,6 +70519,7 @@
       "tags": [
         "Anime",
         "Comedy",
+        "Flow:ArtikelstatusAktiv",
         "FSK18",
         "Online",
         "peppermint anime"
@@ -70530,7 +70535,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "9.90",
           "grams": 83,
           "compare_at_price": "41.90",
@@ -71486,6 +71491,7 @@
       "tags": [
         "Action",
         "Anime",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime"
       ],
@@ -71500,7 +71506,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "29.90",
           "grams": 85,
           "compare_at_price": "41.90",
@@ -75086,6 +75092,7 @@
       "tags": [
         "Anime",
         "Crunchyroll",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "Sammelschuber",
         "Sport"
@@ -75101,7 +75108,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "9.90",
           "grams": 261,
           "compare_at_price": "39.90",
@@ -232145,6 +232152,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
+        "Flow:ArtikelstatusAktiv",
         "Online"
       ],
       "variants": [
@@ -232158,7 +232166,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "39.90",
           "grams": 100,
           "compare_at_price": "39.90",
