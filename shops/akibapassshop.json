@@ -83901,6 +83901,7 @@
         "Action",
         "Anime",
         "Crunchyroll",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "Sammelschuber"
       ],
@@ -117668,6 +117669,7 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
+        "Flow:ArtikelstatusAktiv",
         "Online"
       ],
       "variants": [
@@ -117681,7 +117683,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "39.90",
           "grams": 137,
           "compare_at_price": "39.90",
@@ -125641,7 +125643,6 @@
       "tags": [
         "Anime",
         "Crunchyroll",
-        "Flow:ArtikelstatusAktiv",
         "Online",
         "Sammelschuber",
         "Sport"
@@ -128113,7 +128114,6 @@
       "tags": [
         "Anime",
         "Crunchyroll",
-        "Flow:ArtikelstatusAktiv",
         "Online",
         "Sport"
       ],
@@ -165262,7 +165262,38 @@
           "created_at": "2026-12-18T13:45:12+01:00"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "id": 89673127854344,
+          "created_at": "2026-12-18T19:34:18+01:00",
+          "position": 1,
+          "product_id": 12600710496520,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/attack-on-titan-the-last-attack-blu-ray-standard-edition-848.webp?v=1797618858",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673128280328,
+          "created_at": "2026-12-18T19:34:33+01:00",
+          "position": 2,
+          "product_id": 12600710496520,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/attack-on-titan-the-last-attack-blu-ray-standard-edition-505.webp?v=1797618873",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673128968456,
+          "created_at": "2026-12-18T19:34:47+01:00",
+          "position": 3,
+          "product_id": 12600710496520,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/attack-on-titan-the-last-attack-blu-ray-standard-edition-535.webp?v=1797618887",
+          "width": 2500,
+          "height": 2500
+        }
+      ],
       "options": [
         {
           "name": "Title",
@@ -165302,7 +165333,38 @@
           "created_at": "2026-12-18T13:45:07+01:00"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "id": 89673072738568,
+          "created_at": "2026-12-18T19:24:19+01:00",
+          "position": 1,
+          "product_id": 12600709841160,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/attack-on-titan-the-last-attack-steelbook-4k-uhd-blu-ray-283.webp?v=1797618259",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673073131784,
+          "created_at": "2026-12-18T19:24:33+01:00",
+          "position": 2,
+          "product_id": 12600709841160,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/attack-on-titan-the-last-attack-steelbook-4k-uhd-blu-ray-172.webp?v=1797618273",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673073525000,
+          "created_at": "2026-12-18T19:24:47+01:00",
+          "position": 3,
+          "product_id": 12600709841160,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/attack-on-titan-the-last-attack-steelbook-4k-uhd-blu-ray-399.webp?v=1797618287",
+          "width": 2500,
+          "height": 2500
+        }
+      ],
       "options": [
         {
           "name": "Title",
@@ -165342,7 +165404,48 @@
           "created_at": "2026-12-18T13:45:19+01:00"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "id": 89673077784840,
+          "created_at": "2026-12-18T19:26:32+01:00",
+          "position": 1,
+          "product_id": 12600711020808,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/hells-paradise-season-1-gesamtausgabe-steelbook-blu-ray-479.webp?v=1797618392",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673078276360,
+          "created_at": "2026-12-18T19:26:47+01:00",
+          "position": 2,
+          "product_id": 12600711020808,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/hells-paradise-season-1-gesamtausgabe-steelbook-blu-ray-977.webp?v=1797618407",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673078702344,
+          "created_at": "2026-12-18T19:27:02+01:00",
+          "position": 3,
+          "product_id": 12600711020808,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/hells-paradise-season-1-gesamtausgabe-steelbook-blu-ray-538.webp?v=1797618422",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673078931720,
+          "created_at": "2026-12-18T19:27:14+01:00",
+          "position": 4,
+          "product_id": 12600711020808,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/hells-paradise-season-1-gesamtausgabe-steelbook-blu-ray-473.webp?v=1797618434",
+          "width": 2500,
+          "height": 2500
+        }
+      ],
       "options": [
         {
           "name": "Title",
@@ -165382,7 +165485,38 @@
           "created_at": "2026-12-18T13:45:14+01:00"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "id": 89673073492232,
+          "created_at": "2026-12-18T19:24:47+01:00",
+          "position": 1,
+          "product_id": 12600710627592,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/my-status-as-assassin-obviously-exceeds-the-heros-season-1-428.webp?v=1797618287",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673073983752,
+          "created_at": "2026-12-18T19:24:59+01:00",
+          "position": 2,
+          "product_id": 12600710627592,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/my-status-as-assassin-obviously-exceeds-the-heros-season-1-288.webp?v=1797618299",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673074737416,
+          "created_at": "2026-12-18T19:25:18+01:00",
+          "position": 3,
+          "product_id": 12600710627592,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/my-status-as-assassin-obviously-exceeds-the-heros-season-1-340.webp?v=1797618318",
+          "width": 2500,
+          "height": 2500
+        }
+      ],
       "options": [
         {
           "name": "Title",
@@ -165422,7 +165556,58 @@
           "created_at": "2026-12-18T13:45:11+01:00"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "id": 89673067168008,
+          "created_at": "2026-12-18T19:22:30+01:00",
+          "position": 1,
+          "product_id": 12600710430984,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/spy-x-family-season-1-gesamtausgabe-steelbook-blu-ray-gesamtausgabe-340.webp?v=1797618150",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673067593992,
+          "created_at": "2026-12-18T19:22:45+01:00",
+          "position": 2,
+          "product_id": 12600710430984,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/spy-x-family-season-1-gesamtausgabe-steelbook-blu-ray-gesamtausgabe-893.webp?v=1797618165",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673068019976,
+          "created_at": "2026-12-18T19:22:58+01:00",
+          "position": 3,
+          "product_id": 12600710430984,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/spy-x-family-season-1-gesamtausgabe-steelbook-blu-ray-gesamtausgabe-683.webp?v=1797618178",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673069429000,
+          "created_at": "2026-12-18T19:23:12+01:00",
+          "position": 4,
+          "product_id": 12600710430984,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/spy-x-family-season-1-gesamtausgabe-steelbook-blu-ray-gesamtausgabe-590.webp?v=1797618192",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673070477576,
+          "created_at": "2026-12-18T19:23:25+01:00",
+          "position": 5,
+          "product_id": 12600710430984,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/spy-x-family-season-1-gesamtausgabe-steelbook-blu-ray-gesamtausgabe-627.webp?v=1797618205",
+          "width": 2500,
+          "height": 2500
+        }
+      ],
       "options": [
         {
           "name": "Title",
@@ -165462,7 +165647,38 @@
           "created_at": "2026-12-18T13:45:21+01:00"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "id": 89673122775304,
+          "created_at": "2026-12-18T19:32:21+01:00",
+          "position": 1,
+          "product_id": 12600711119112,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/tales-of-wedding-rings-season-2-gesamtausgabe-blu-ray-gesamtausgabe-658.webp?v=1797618741",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673124086024,
+          "created_at": "2026-12-18T19:32:34+01:00",
+          "position": 2,
+          "product_id": 12600711119112,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/tales-of-wedding-rings-season-2-gesamtausgabe-blu-ray-gesamtausgabe-458.webp?v=1797618754",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673124315400,
+          "created_at": "2026-12-18T19:32:48+01:00",
+          "position": 3,
+          "product_id": 12600711119112,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/tales-of-wedding-rings-season-2-gesamtausgabe-blu-ray-gesamtausgabe-183.webp?v=1797618768",
+          "width": 2500,
+          "height": 2500
+        }
+      ],
       "options": [
         {
           "name": "Title",
@@ -165502,7 +165718,38 @@
           "created_at": "2026-12-18T13:45:20+01:00"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "id": 89673073885448,
+          "created_at": "2026-12-18T19:24:54+01:00",
+          "position": 1,
+          "product_id": 12600711053576,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/the-apothecary-diaries-tagebuecher-apothekerin-season-2-vol-3-blu-376.webp?v=1797618294",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673074344200,
+          "created_at": "2026-12-18T19:25:10+01:00",
+          "position": 2,
+          "product_id": 12600711053576,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/the-apothecary-diaries-tagebuecher-apothekerin-season-2-vol-3-blu-310.webp?v=1797618310",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673075425544,
+          "created_at": "2026-12-18T19:25:24+01:00",
+          "position": 3,
+          "product_id": 12600711053576,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/the-apothecary-diaries-tagebuecher-apothekerin-season-2-vol-3-blu-231.webp?v=1797618324",
+          "width": 2500,
+          "height": 2500
+        }
+      ],
       "options": [
         {
           "name": "Title",
@@ -165542,7 +165789,38 @@
           "created_at": "2026-12-18T13:45:19+01:00"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "id": 89673073950984,
+          "created_at": "2026-12-18T19:24:58+01:00",
+          "position": 1,
+          "product_id": 12600710955272,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/the-apothecary-diaries-tagebuecher-apothekerin-season-2-vol-3-dvd-130.webp?v=1797618298",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673074573576,
+          "created_at": "2026-12-18T19:25:15+01:00",
+          "position": 2,
+          "product_id": 12600710955272,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/the-apothecary-diaries-tagebuecher-apothekerin-season-2-vol-3-dvd-467.webp?v=1797618315",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673075622152,
+          "created_at": "2026-12-18T19:25:28+01:00",
+          "position": 3,
+          "product_id": 12600710955272,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/the-apothecary-diaries-tagebuecher-apothekerin-season-2-vol-3-dvd-165.webp?v=1797618328",
+          "width": 2500,
+          "height": 2500
+        }
+      ],
       "options": [
         {
           "name": "Title",
@@ -165582,7 +165860,38 @@
           "created_at": "2026-12-18T13:45:17+01:00"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "id": 89673077686536,
+          "created_at": "2026-12-18T19:26:19+01:00",
+          "position": 1,
+          "product_id": 12600710856968,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-movies-box-vol-3-blu-ray-standard-edition-crunchyroll-415.webp?v=1797618379",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673077850376,
+          "created_at": "2026-12-18T19:26:33+01:00",
+          "position": 2,
+          "product_id": 12600710856968,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-movies-box-vol-3-blu-ray-standard-edition-crunchyroll-781.webp?v=1797618393",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673078243592,
+          "created_at": "2026-12-18T19:26:46+01:00",
+          "position": 3,
+          "product_id": 12600710856968,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-movies-box-vol-3-blu-ray-standard-edition-crunchyroll-864.webp?v=1797618406",
+          "width": 2500,
+          "height": 2500
+        }
+      ],
       "options": [
         {
           "name": "Title",
@@ -165622,7 +165931,38 @@
           "created_at": "2026-12-18T13:45:16+01:00"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "id": 89673074114824,
+          "created_at": "2026-12-18T19:25:02+01:00",
+          "position": 1,
+          "product_id": 12600710758664,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-movies-box-vol-3-dvd-standard-edition-crunchyroll-152.webp?v=1797618302",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673074704648,
+          "created_at": "2026-12-18T19:25:17+01:00",
+          "position": 2,
+          "product_id": 12600710758664,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-movies-box-vol-3-dvd-standard-edition-crunchyroll-392.webp?v=1797618317",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89673075785992,
+          "created_at": "2026-12-18T19:25:32+01:00",
+          "position": 3,
+          "product_id": 12600710758664,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/dragonball-z-movies-box-vol-3-dvd-standard-edition-crunchyroll-557.webp?v=1797618332",
+          "width": 2500,
+          "height": 2500
+        }
+      ],
       "options": [
         {
           "name": "Title",
