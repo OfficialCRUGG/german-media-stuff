@@ -181548,8 +181548,7 @@
       "tags": [
         "Click&Collect",
         "Flow:ArtikelstatusAktiv",
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -181563,7 +181562,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "37.90",
+          "price": "43.90",
           "grams": 110,
           "compare_at_price": "43.90",
           "position": 1,
@@ -181603,8 +181602,7 @@
       "product_type": "",
       "tags": [
         "Click&Collect",
-        "Online",
-        "sale-dezember-2026"
+        "Online"
       ],
       "variants": [
         {
@@ -181618,7 +181616,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "45.90",
+          "price": "53.90",
           "grams": 0,
           "compare_at_price": "53.90",
           "position": 1,
@@ -209228,7 +209226,6 @@
       "tags": [
         "AnimagiC2026",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -209243,7 +209240,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "12.90",
           "grams": 20,
           "compare_at_price": "12.90",
           "position": 1,
@@ -209294,7 +209291,6 @@
       "tags": [
         "AnimagiC2026",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -209309,7 +209305,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "12.90",
           "grams": 20,
           "compare_at_price": "12.90",
           "position": 1,
@@ -209360,7 +209356,6 @@
       "tags": [
         "AnimagiC2026",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -209375,7 +209370,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "12.90",
           "grams": 20,
           "compare_at_price": "12.90",
           "position": 1,
@@ -209426,7 +209421,6 @@
       "tags": [
         "AnimagiC2026",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -209441,7 +209435,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "12.90",
           "grams": 20,
           "compare_at_price": "12.90",
           "position": 1,
@@ -209492,7 +209486,6 @@
       "tags": [
         "AnimagiC2026",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -209507,7 +209500,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "12.90",
           "grams": 20,
           "compare_at_price": "12.90",
           "position": 1,
@@ -209558,7 +209551,6 @@
       "tags": [
         "AnimagiC2026",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -209573,7 +209565,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "11.90",
+          "price": "14.90",
           "grams": 20,
           "compare_at_price": "14.90",
           "position": 1,
@@ -209614,7 +209606,6 @@
       "tags": [
         "AnimagiC2026",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -209629,7 +209620,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "11.90",
+          "price": "14.90",
           "grams": 20,
           "compare_at_price": "14.90",
           "position": 1,
@@ -209670,7 +209661,6 @@
       "tags": [
         "AnimagiC2026",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -209685,7 +209675,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "7.90",
+          "price": "9.90",
           "grams": 0,
           "compare_at_price": "9.90",
           "position": 1,
@@ -209726,7 +209716,6 @@
       "tags": [
         "AnimagiC2026",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -209741,7 +209730,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "8.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
@@ -209822,7 +209811,6 @@
       "tags": [
         "AnimagiC2026",
         "Online",
-        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -209837,7 +209825,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "8.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
