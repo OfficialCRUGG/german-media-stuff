@@ -152240,7 +152240,7 @@
           "featured_image": null,
           "available": true,
           "price": "2.90",
-          "grams": 15000,
+          "grams": 150,
           "compare_at_price": "2.90",
           "position": 1,
           "product_id": 10704917659912,
@@ -154535,7 +154535,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "89.90",
+          "price": "79.90",
           "grams": 0,
           "compare_at_price": "89.90",
           "position": 1,
@@ -184968,6 +184968,7 @@
       "product_type": "",
       "tags": [
         "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
