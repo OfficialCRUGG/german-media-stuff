@@ -180773,6 +180773,7 @@
       "product_type": "",
       "tags": [
         "Click&Collect",
+        "Flow:ArtikelstatusAktiv",
         "Online",
         "sale-dezember-2026"
       ],
@@ -180787,7 +180788,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "37.90",
           "grams": 110,
           "compare_at_price": "43.90",
@@ -180842,7 +180843,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "45.90",
           "grams": 0,
           "compare_at_price": "53.90",
@@ -215076,6 +215077,7 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
+        "Flow:ArtikelstatusAktiv",
         "Online"
       ],
       "variants": [
@@ -215089,7 +215091,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "0.00",
           "grams": 50,
           "compare_at_price": "0.00",
