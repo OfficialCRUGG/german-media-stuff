@@ -168877,7 +168877,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Flow:Releaseplan-Anime"
+        "Flow:Releaseplan-Anime",
+        "Flow:XentralRestmengeOffen"
       ],
       "variants": [
         {
@@ -206065,7 +206066,8 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Flow:Releaseplan-Merch"
+        "Flow:Releaseplan-Merch",
+        "Flow:XentralRestmengeOffen"
       ],
       "variants": [
         {
@@ -206078,7 +206080,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "2.90",
           "grams": 0,
           "compare_at_price": "0.00",
