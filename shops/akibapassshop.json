@@ -160617,6 +160617,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -160630,7 +160632,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "59.90",
           "grams": 340,
           "compare_at_price": "59.90",
@@ -160700,8 +160702,6 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
-        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -160715,7 +160715,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "49.90",
           "grams": 390,
           "compare_at_price": "49.90",
@@ -162503,6 +162503,8 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
+        "Badge:Vorbestellen",
+        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -162516,7 +162518,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "62.90",
           "grams": 240,
           "compare_at_price": "62.90",
@@ -164233,42 +164235,42 @@
       ],
       "images": [
         {
-          "id": 89661526606088,
-          "created_at": "2026-12-18T11:49:34+01:00",
+          "id": 89662064853256,
+          "created_at": "2026-12-18T12:06:20+01:00",
           "position": 1,
           "product_id": 12482202665224,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/ToBeHeroX_BD.png?v=1797590977",
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/to-be-hero-x-season-1-gesamtausgabe-blu-ray-gesamtausgabe-535.webp?v=1797591980",
           "width": 2500,
           "height": 2500
         },
         {
-          "id": 89661528703240,
-          "created_at": "2026-12-18T11:49:36+01:00",
+          "id": 89662072160520,
+          "created_at": "2026-12-18T12:06:35+01:00",
           "position": 2,
           "product_id": 12482202665224,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/ToBeHeroX_BD_Complete.png?v=1797590979",
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/to-be-hero-x-season-1-gesamtausgabe-blu-ray-gesamtausgabe-230.webp?v=1797591995",
           "width": 2500,
           "height": 2500
         },
         {
-          "id": 89661532963080,
-          "created_at": "2026-12-18T11:49:40+01:00",
+          "id": 89662077042952,
+          "created_at": "2026-12-18T12:06:48+01:00",
           "position": 3,
           "product_id": 12482202665224,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/ToBeHeroX_BD_Back.png?v=1797590982",
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/to-be-hero-x-season-1-gesamtausgabe-blu-ray-gesamtausgabe-288.webp?v=1797592008",
           "width": 2500,
           "height": 2500
         },
         {
-          "id": 89661534470408,
-          "created_at": "2026-12-18T11:49:42+01:00",
+          "id": 89662082154760,
+          "created_at": "2026-12-18T12:07:00+01:00",
           "position": 4,
           "product_id": 12482202665224,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/ToBeHeroX_BD_Front.png?v=1797590984",
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/to-be-hero-x-season-1-gesamtausgabe-blu-ray-gesamtausgabe-972.webp?v=1797592020",
           "width": 2500,
           "height": 2500
         }
