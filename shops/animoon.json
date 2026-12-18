@@ -50592,7 +50592,7 @@
               55948645040393
             ]
           },
-          "available": false,
+          "available": true,
           "price": "23.00",
           "grams": 300,
           "compare_at_price": null,
@@ -50785,7 +50785,7 @@
               56155633352969
             ]
           },
-          "available": false,
+          "available": true,
           "price": "23.00",
           "grams": 300,
           "compare_at_price": null,
@@ -50916,7 +50916,7 @@
               56967272792329
             ]
           },
-          "available": false,
+          "available": true,
           "price": "23.00",
           "grams": 300,
           "compare_at_price": null,
