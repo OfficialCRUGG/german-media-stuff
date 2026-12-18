@@ -164233,12 +164233,42 @@
       ],
       "images": [
         {
-          "id": 88771787129096,
-          "created_at": "2026-11-18T15:46:57+01:00",
+          "id": 89661526606088,
+          "created_at": "2026-12-18T11:49:34+01:00",
           "position": 1,
           "product_id": 12482202665224,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/to-be-hero-x-season-1-gesamtausgabe-blu-ray-gesamtausgabe-553.webp?v=1795013217",
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/ToBeHeroX_BD.png?v=1797590977",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89661528703240,
+          "created_at": "2026-12-18T11:49:36+01:00",
+          "position": 2,
+          "product_id": 12482202665224,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/ToBeHeroX_BD_Complete.png?v=1797590979",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89661532963080,
+          "created_at": "2026-12-18T11:49:40+01:00",
+          "position": 3,
+          "product_id": 12482202665224,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/ToBeHeroX_BD_Back.png?v=1797590982",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "id": 89661534470408,
+          "created_at": "2026-12-18T11:49:42+01:00",
+          "position": 4,
+          "product_id": 12482202665224,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/ToBeHeroX_BD_Front.png?v=1797590984",
           "width": 2500,
           "height": 2500
         }
