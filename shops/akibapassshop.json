@@ -160637,7 +160637,6 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
@@ -162523,7 +162522,6 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
@@ -183617,7 +183615,6 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
@@ -183683,7 +183680,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Flow:Releaseplan-Anime"
+        "Flow:Releaseplan-Anime",
+        "Flow:XentralRestmengeOffen"
       ],
       "variants": [
         {
@@ -235229,7 +235227,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Flow:Releaseplan-Anime"
+        "Flow:Releaseplan-Anime",
+        "Flow:XentralRestmengeOffen"
       ],
       "variants": [
         {
