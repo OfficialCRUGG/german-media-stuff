@@ -11831,7 +11831,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "2.40",
           "grams": 89,
           "compare_at_price": "19.90",
@@ -217448,6 +217448,86 @@
       ]
     },
     {
+      "id": 12613781651720,
+      "title": "I’ve Somehow Gotten Stronger When I Improved My Farm-Related Skills  - Die komplette Serie (Blu-Ray)",
+      "handle": "i-ve-somehow-gotten-stronger-when-i-improved-my-farm-related-skills-die-komplette-serie-blu-ray",
+      "published_at": "2026-12-21T15:02:55+01:00",
+      "created_at": "2026-12-21T14:38:16+01:00",
+      "vendor": "polyband anime",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 60126653186312,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "26pol064",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "32.90",
+          "grams": 0,
+          "compare_at_price": "42.90",
+          "position": 1,
+          "product_id": 12613781651720,
+          "created_at": "2026-12-21T14:38:16+01:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12613780209928,
+      "title": "I’ve Somehow Gotten Stronger When I Improved My Farm-Related Skills  - Die komplette Serie (DVD)",
+      "handle": "i-ve-somehow-gotten-stronger-when-i-improved-my-farm-related-skills-die-komplette-serie-dvd",
+      "published_at": "2026-12-21T15:02:55+01:00",
+      "created_at": "2026-12-21T14:35:16+01:00",
+      "vendor": "polyband anime",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 60126647550216,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "26pol063",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "22.90",
+          "grams": 0,
+          "compare_at_price": "42.90",
+          "position": 1,
+          "product_id": 12613780209928,
+          "created_at": "2026-12-21T14:35:16+01:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
       "id": 12138654531848,
       "title": "I Want You to Show Me Your Panties with a Disgusted Face Returns - Limited Edition (Blu-ray)",
       "handle": "i-want-you-to-show-me-your-panties-with-a-disgusted-face-returns-limited-edition-blu-ray",
@@ -219013,6 +219093,46 @@
           "height": 800
         }
       ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12613787844872,
+      "title": "Meine Wiedergeburt als Schleim in einer anderen Welt - Socken -Rimuru (Größe 36-40)",
+      "handle": "meine-wiedergeburt-als-schleim-in-einer-anderen-welt-socken-rimuru-grosse-36-40",
+      "published_at": "2026-12-21T15:02:55+01:00",
+      "created_at": "2026-12-21T14:48:27+01:00",
+      "vendor": "Sakami Merchandise",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 60126684872968,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "26sam235",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "8.90",
+          "grams": 0,
+          "compare_at_price": "1.90",
+          "position": 1,
+          "product_id": 12613787844872,
+          "created_at": "2026-12-21T14:48:27+01:00"
+        }
+      ],
+      "images": [],
       "options": [
         {
           "name": "Title",
@@ -234574,6 +234694,46 @@
           "height": 2500
         }
       ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12613773525256,
+      "title": "When Will Ayumu Make His Move? - Die komplette Serie (DVD)",
+      "handle": "when-will-ayumu-make-his-move-die-komplette-serie-dvd",
+      "published_at": "2026-12-21T15:02:55+01:00",
+      "created_at": "2026-12-21T14:29:05+01:00",
+      "vendor": "polyband anime",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 60126291984648,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "26pol062",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "22.90",
+          "grams": 0,
+          "compare_at_price": "42.90",
+          "position": 1,
+          "product_id": 12613773525256,
+          "created_at": "2026-12-21T14:29:06+01:00"
+        }
+      ],
+      "images": [],
       "options": [
         {
           "name": "Title",
