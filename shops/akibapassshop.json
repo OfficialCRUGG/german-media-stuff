@@ -169656,7 +169656,8 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Flow:Releaseplan-Anime"
+        "Flow:Releaseplan-Anime",
+        "Flow:XentralRestmengeOffen"
       ],
       "variants": [
         {
