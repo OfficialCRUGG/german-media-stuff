@@ -4798,7 +4798,7 @@
       "tags": [
         "Filme & Serien",
         "Komödie & Drama",
-        "preorder",
+        "Neuheiten",
         "Serien"
       ],
       "variants": [
@@ -4875,7 +4875,7 @@
         "Blu-ray",
         "Filme & Serien",
         "Komödie & Drama",
-        "preorder",
+        "Neuheiten",
         "Serien"
       ],
       "variants": [
@@ -11685,64 +11685,6 @@
       ]
     },
     {
-      "id": 7845417812021,
-      "title": "Der kleine Maulwurf Komplettbox (9 DVDs)",
-      "handle": "der-kleine-maulwurf-komplettbox-9-dvds",
-      "published_at": "2025-02-05T17:39:47+01:00",
-      "created_at": "2025-02-05T17:39:47+01:00",
-      "vendor": "LEONINE Distribution GmbH",
-      "product_type": "DVD",
-      "tags": [
-        "Box",
-        "Boxset",
-        "DVD",
-        "DVD Box",
-        "Family & Kids",
-        "Serienklassiker"
-      ],
-      "variants": [
-        {
-          "id": 44313024987189,
-          "title": "Default Title",
-          "option1": "Default Title",
-          "option2": null,
-          "option3": null,
-          "sku": "LEO-00180",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": false,
-          "price": "69.99",
-          "grams": 0,
-          "compare_at_price": null,
-          "position": 1,
-          "product_id": 7845417812021,
-          "created_at": "2025-02-05T17:39:48+01:00"
-        }
-      ],
-      "images": [
-        {
-          "id": 36156713861173,
-          "created_at": "2025-02-05T17:45:42+01:00",
-          "position": 1,
-          "product_id": 7845417812021,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/derkleinemaulwurfkomplettbox9dvdsdvdbox40429991296033d72dpijpg_704b974b-38ea-4552-a220-14c8b4dd142b.jpg?v=1738773942",
-          "width": 1370,
-          "height": 1856
-        }
-      ],
-      "options": [
-        {
-          "name": "Title",
-          "position": 1,
-          "values": [
-            "Default Title"
-          ]
-        }
-      ]
-    },
-    {
       "id": 7850978574389,
       "title": "Der Kommissar Komplettbox (24 Discs; Stackpaks)",
       "handle": "der-kommissar-komplettbox-neu-24-discs-stackpaks",
@@ -15310,7 +15252,7 @@
         "DVD",
         "Filme & Serien",
         "Komödie & Drama",
-        "preorder"
+        "Neuheiten"
       ],
       "variants": [
         {
@@ -15989,7 +15931,7 @@
       "product_type": "DVD",
       "tags": [
         "DVD",
-        "preorder",
+        "Neuheiten",
         "Serien"
       ],
       "variants": [
@@ -16054,7 +15996,7 @@
       "product_type": "BluRay",
       "tags": [
         "Blu-ray",
-        "preorder",
+        "Neuheiten",
         "Serien"
       ],
       "variants": [
@@ -42585,7 +42527,7 @@
       "product_type": "DVD",
       "tags": [
         "DVD",
-        "preorder",
+        "Neuheiten",
         "Science-Fiction",
         "Serien"
       ],
@@ -42651,7 +42593,7 @@
       "product_type": "BluRay",
       "tags": [
         "Blu-Ray",
-        "preorder",
+        "Neuheiten",
         "Science-Fiction",
         "Serien"
       ],
@@ -45247,7 +45189,7 @@
       "tags": [
         "Action & Thriller",
         "DVD",
-        "preorder",
+        "Neuheiten",
         "Serien"
       ],
       "variants": [
@@ -46039,7 +45981,7 @@
         "4K UHD + Blu-ray",
         "Action & Thriller",
         "Filme & Serien",
-        "preorder",
+        "Neuheiten",
         "Steelbooks"
       ],
       "variants": [
