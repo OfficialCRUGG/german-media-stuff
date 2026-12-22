@@ -169656,8 +169656,7 @@
       "product_type": "",
       "tags": [
         "Flow:ArtikelstatusAktiv",
-        "Flow:Releaseplan-Anime",
-        "Flow:XentralRestmengeOffen"
+        "Flow:Releaseplan-Anime"
       ],
       "variants": [
         {
@@ -186813,12 +186812,12 @@
       ],
       "images": [
         {
-          "id": 89731616407816,
-          "created_at": "2026-12-22T11:02:21+01:00",
+          "id": 89732007985416,
+          "created_at": "2026-12-22T11:18:34+01:00",
           "position": 1,
           "product_id": 12524653117704,
           "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/4006448368876_Shiboyugi_Vol1_BD_Front.png?v=1797933743",
+          "src": "https://cdn.shopify.com/s/files/1/0882/2630/0168/files/shiboyugi-phantom-maedchen-spiel-todes-vol-1-limited-edition-541.webp?v=1797934714",
           "width": 2500,
           "height": 2500
         }
