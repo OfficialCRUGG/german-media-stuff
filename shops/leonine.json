@@ -2354,6 +2354,140 @@
       ]
     },
     {
+      "id": 15628274794549,
+      "title": "Angry Birds 3: Der Film",
+      "handle": "angry-birds-3-der-film",
+      "published_at": "2026-12-23T14:01:49+01:00",
+      "created_at": "2026-12-23T13:02:23+01:00",
+      "vendor": "LEONINE Distribution GmbH",
+      "product_type": "DVD",
+      "tags": [
+        "DVD",
+        "Family & Kids",
+        "Filme",
+        "Filme & Serien",
+        "preorder"
+      ],
+      "variants": [
+        {
+          "id": 68617301360693,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "LEO-00835",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "14.99",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15628274794549,
+          "created_at": "2026-12-23T13:02:23+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 40152526159925,
+          "created_at": "2026-12-23T13:02:39+01:00",
+          "position": 1,
+          "product_id": 15628274794549,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122983160401jpg-258635.jpg?v=1798027359",
+          "width": 1530,
+          "height": 2163
+        },
+        {
+          "id": 40152527110197,
+          "created_at": "2026-12-23T13:02:42+01:00",
+          "position": 2,
+          "product_id": 15628274794549,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122983160402jpg-258686.jpg?v=1798027362",
+          "width": 1174,
+          "height": 1879
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15628274696245,
+      "title": "Angry Birds 3: Der Film Blu-ray",
+      "handle": "angry-birds-3-der-film-blu-ray",
+      "published_at": "2026-12-23T14:01:27+01:00",
+      "created_at": "2026-12-23T13:02:19+01:00",
+      "vendor": "LEONINE Distribution GmbH",
+      "product_type": "BluRay",
+      "tags": [
+        "Blu-ray",
+        "Family & Kids",
+        "Filme",
+        "Filme & Serien",
+        "preorder"
+      ],
+      "variants": [
+        {
+          "id": 68617301262389,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "LEO-00834",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "17.99",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15628274696245,
+          "created_at": "2026-12-23T13:02:19+01:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 40152524259381,
+          "created_at": "2026-12-23T13:02:32+01:00",
+          "position": 1,
+          "product_id": 15628274696245,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122983161101jpg-258431.jpg?v=1798027353",
+          "width": 1500,
+          "height": 1915
+        },
+        {
+          "id": 40152524914741,
+          "created_at": "2026-12-23T13:02:35+01:00",
+          "position": 2,
+          "product_id": 15628274696245,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0656/8322/6677/files/406122983161102jpg-258482.jpg?v=1798027356",
+          "width": 1172,
+          "height": 1680
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
       "id": 7855647981621,
       "title": "Anselm – Das Rauschen der Zeit [3D Special Edition] (2D + 3D Version)",
       "handle": "anselm-das-rauschen-der-zeit-3d-special-edition-2d-3d-version",
