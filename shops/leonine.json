@@ -18821,7 +18821,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "24.99",
           "grams": 1000,
           "compare_at_price": "34.99",
@@ -38641,7 +38641,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "34.99",
           "grams": 200,
           "compare_at_price": null,
@@ -46493,7 +46493,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "24.99",
           "grams": 0,
           "compare_at_price": "34.99",
@@ -50746,7 +50746,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "24.99",
           "grams": 300,
           "compare_at_price": "29.99",
@@ -50807,8 +50807,7 @@
       "product_type": "4K UHD",
       "tags": [
         "Action & Thriller",
-        "Blu-ray",
-        "Neuheiten"
+        "Blu-ray"
       ],
       "variants": [
         {
