@@ -31825,7 +31825,8 @@
         "Anime",
         "Dauersale",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -31839,7 +31840,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "4.90",
+          "price": "2.40",
           "grams": 0,
           "compare_at_price": "39.90",
           "position": 1,
@@ -31892,7 +31893,8 @@
         "Anime",
         "Dauersale",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -31906,7 +31908,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "4.90",
+          "price": "2.40",
           "grams": 0,
           "compare_at_price": "36.90",
           "position": 1,
@@ -31950,7 +31952,8 @@
         "Dauersale",
         "Frisch eingetroffen",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -31964,7 +31967,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "2.40",
           "grams": 100,
           "compare_at_price": "39.90",
           "position": 1,
@@ -32018,7 +32021,8 @@
         "Dauersale",
         "Frisch eingetroffen",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -32032,7 +32036,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "2.40",
           "grams": 130,
           "compare_at_price": "36.90",
           "position": 1,
@@ -57680,7 +57684,8 @@
         "Flow:ArtikelstatusAktiv",
         "Frisch eingetroffen",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -57694,7 +57699,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "24.90",
           "grams": 208,
           "compare_at_price": "59.90",
           "position": 1,
@@ -57737,7 +57742,8 @@
         "Anime",
         "Dauersale",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -57751,7 +57757,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "8.40",
           "grams": 270,
           "compare_at_price": "54.90",
           "position": 1,
@@ -66616,6 +66622,7 @@
         "Frühstücksbrettchen",
         "Online",
         "sale-august-2026",
+        "sale-dezember-2026",
         "Schneidebrett",
         "warenpost"
       ],
@@ -66631,7 +66638,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "8.40",
           "grams": 110,
           "compare_at_price": "12.90",
           "position": 1,
@@ -70268,7 +70275,8 @@
         "Comedy",
         "FSK18",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -70282,7 +70290,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "41.90",
+          "price": "12.90",
           "grams": 90,
           "compare_at_price": "41.90",
           "position": 1,
@@ -70396,7 +70404,8 @@
         "FSK18",
         "Online",
         "peppermint anime",
-        "sale-august-2026"
+        "sale-august-2026",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -70410,7 +70419,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "19.90",
+          "price": "11.90",
           "grams": 109,
           "compare_at_price": "38.90",
           "position": 1,
@@ -70511,10 +70520,10 @@
       "tags": [
         "Anime",
         "Comedy",
-        "Flow:ArtikelstatusAktiv",
         "FSK18",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -70527,8 +70536,8 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
-          "price": "9.90",
+          "available": false,
+          "price": "3.40",
           "grams": 83,
           "compare_at_price": "41.90",
           "position": 1,
@@ -70631,7 +70640,8 @@
         "Comedy",
         "FSK18",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -70645,7 +70655,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "19.90",
+          "price": "11.90",
           "grams": 110,
           "compare_at_price": "38.90",
           "position": 1,
@@ -72153,6 +72163,7 @@
         "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime",
+        "sale-dezember-2026",
         "Sport"
       ],
       "variants": [
@@ -72167,7 +72178,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "24.90",
           "grams": 220,
           "compare_at_price": "59.90",
           "position": 1,
@@ -72206,7 +72217,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -72220,7 +72232,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "54.90",
+          "price": "22.90",
           "grams": 270,
           "compare_at_price": "54.90",
           "position": 1,
@@ -110274,7 +110286,8 @@
         "Flow:ArtikelstatusAktiv",
         "FSK18",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -110288,7 +110301,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "45.90",
+          "price": "23.90",
           "grams": 114,
           "compare_at_price": "45.90",
           "position": 1,
@@ -139340,7 +139353,8 @@
         "Anime",
         "Comedy",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -139354,7 +139368,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "29.90",
           "grams": 114,
           "compare_at_price": "52.90",
           "position": 1,
@@ -183153,7 +183167,8 @@
       "tags": [
         "Flow:ArtikelstatusAktiv",
         "Online",
-        "sale-august-2026"
+        "sale-august-2026",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -183167,7 +183182,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "69.90",
+          "price": "49.90",
           "grams": 169,
           "compare_at_price": "69.90",
           "position": 1,
