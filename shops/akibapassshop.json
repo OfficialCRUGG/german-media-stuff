@@ -109031,7 +109031,8 @@
         "Anime",
         "Comedy",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -109045,7 +109046,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "26.90",
           "grams": 114,
           "compare_at_price": "52.90",
           "position": 1,
@@ -109107,7 +109108,8 @@
         "Anime",
         "Comedy",
         "Online",
-        "peppermint anime"
+        "peppermint anime",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -109121,7 +109123,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "26.90",
           "grams": 112,
           "compare_at_price": "52.90",
           "position": 1,
@@ -138350,6 +138352,7 @@
         "AnimagiC-Merch",
         "Dauersale",
         "Online",
+        "sale-dezember-2026",
         "Wallscroll",
         "Wandbanner"
       ],
@@ -138365,7 +138368,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "19.90",
+          "price": "11.90",
           "grams": 120,
           "compare_at_price": "34.90",
           "position": 1,
@@ -138471,7 +138474,8 @@
       "tags": [
         "AnimagiC-Merch",
         "Dauersale",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -138485,7 +138489,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 140,
           "compare_at_price": "19.90",
           "position": 1,
@@ -139115,6 +139119,7 @@
         "Comedy",
         "Online",
         "peppermint anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -139129,7 +139134,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "43.90",
+          "price": "28.90",
           "grams": 119,
           "compare_at_price": "43.90",
           "position": 1,
@@ -139173,6 +139178,7 @@
         "Comedy",
         "Online",
         "peppermint anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -139187,7 +139193,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "43.90",
+          "price": "28.90",
           "grams": 97,
           "compare_at_price": "43.90",
           "position": 1,
@@ -139227,7 +139233,8 @@
       "product_type": "",
       "tags": [
         "AnimagiC2025",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -139241,7 +139248,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "14.90",
           "grams": 110,
           "compare_at_price": "43.90",
           "position": 1,
@@ -139281,7 +139288,8 @@
       "product_type": "",
       "tags": [
         "AnimagiC2025",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -139295,7 +139303,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "14.90",
           "grams": 110,
           "compare_at_price": "43.90",
           "position": 1,
@@ -140244,6 +140252,7 @@
         "Anime",
         "Online",
         "peppermint anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -140258,7 +140267,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "27.90",
           "grams": 210,
           "compare_at_price": "54.90",
           "position": 1,
@@ -140302,6 +140311,7 @@
         "Flow:ArtikelstatusAktiv",
         "Online",
         "peppermint anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -140316,7 +140326,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "39.90",
+          "price": "27.90",
           "grams": 210,
           "compare_at_price": "54.90",
           "position": 1,
@@ -140358,6 +140368,7 @@
         "Anime",
         "Online",
         "peppermint anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -140372,7 +140383,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "27.90",
           "grams": 113,
           "compare_at_price": "54.90",
           "position": 1,
@@ -140424,6 +140435,7 @@
         "Anime",
         "Online",
         "peppermint anime",
+        "sale-dezember-2026",
         "Sammelschuber"
       ],
       "variants": [
@@ -140438,7 +140450,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "29.90",
+          "price": "27.90",
           "grams": 114,
           "compare_at_price": "54.90",
           "position": 1,
@@ -176564,7 +176576,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -176578,7 +176591,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 0,
           "compare_at_price": "9.90",
           "position": 1,
@@ -178023,7 +178036,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -178037,7 +178051,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -178086,7 +178100,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -178100,7 +178115,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -178149,7 +178164,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -178163,7 +178179,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -178214,6 +178230,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -178228,7 +178245,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 0,
           "compare_at_price": "9.90",
           "position": 1,
@@ -181192,7 +181209,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -181206,7 +181224,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "46.90",
+          "price": "40.90",
           "grams": 110,
           "compare_at_price": "49.90",
           "position": 1,
@@ -181246,7 +181264,8 @@
       "product_type": "",
       "tags": [
         "Highlight",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -181260,7 +181279,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "59.90",
+          "price": "51.90",
           "grams": 0,
           "compare_at_price": "59.90",
           "position": 1,
@@ -181478,7 +181497,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -217695,6 +217715,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -217709,7 +217730,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "11.90",
           "grams": 20,
           "compare_at_price": "12.90",
           "position": 1,
@@ -217760,6 +217781,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -217774,7 +217796,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "12.90",
           "grams": 20,
           "compare_at_price": "14.90",
           "position": 1,
@@ -217825,6 +217847,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -217839,7 +217862,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.90",
           "grams": 0,
           "compare_at_price": "9.90",
           "position": 1,
@@ -217890,6 +217913,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -217904,7 +217928,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "12.90",
+          "price": "11.90",
           "grams": 20,
           "compare_at_price": "12.90",
           "position": 1,
@@ -217955,6 +217979,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -217969,7 +217994,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.90",
           "grams": 0,
           "compare_at_price": "9.90",
           "position": 1,
@@ -218020,6 +218045,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -218034,7 +218060,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "12.90",
           "grams": 20,
           "compare_at_price": "14.90",
           "position": 1,
@@ -218130,6 +218156,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -218144,7 +218171,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.90",
           "grams": 0,
           "compare_at_price": "9.90",
           "position": 1,
@@ -218195,6 +218222,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -218209,7 +218237,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "8.90",
           "grams": 0,
           "compare_at_price": "9.90",
           "position": 1,
@@ -218260,6 +218288,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -218274,7 +218303,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "4.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -218325,6 +218354,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -218339,7 +218369,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "4.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -218390,6 +218420,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -218404,7 +218435,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "4.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -218455,6 +218486,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -218469,7 +218501,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "4.40",
           "grams": 20,
           "compare_at_price": "4.90",
           "position": 1,
@@ -218520,6 +218552,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -218534,7 +218567,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "4.40",
           "grams": 0,
           "compare_at_price": "4.90",
           "position": 1,
@@ -218575,6 +218608,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -218589,7 +218623,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "4.40",
           "grams": 0,
           "compare_at_price": "4.90",
           "position": 1,
@@ -218629,7 +218663,8 @@
       "product_type": "",
       "tags": [
         "AnimagiC2026",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -218643,7 +218678,7 @@
           "taxable": true,
           "featured_image": null,
           "available": false,
-          "price": "14.90",
+          "price": "12.90",
           "grams": 0,
           "compare_at_price": "14.90",
           "position": 1,
@@ -226573,7 +226608,8 @@
       "product_type": "",
       "tags": [
         "Click&Collect",
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -226587,7 +226623,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "9.90",
           "grams": 150,
           "compare_at_price": "14.90",
           "position": 1,
@@ -226845,7 +226881,8 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Online"
+        "Online",
+        "sale-dezember-2026"
       ],
       "variants": [
         {
@@ -226859,7 +226896,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "14.90",
+          "price": "9.90",
           "grams": 80,
           "compare_at_price": "14.90",
           "position": 1,
@@ -234526,6 +234563,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -234540,7 +234578,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "7.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -234804,6 +234842,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -234818,7 +234857,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 20,
           "compare_at_price": "9.90",
           "position": 1,
@@ -235012,6 +235051,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -235026,7 +235066,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 0,
           "compare_at_price": "4.90",
           "position": 1,
@@ -235077,6 +235117,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -235091,7 +235132,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 0,
           "compare_at_price": "4.90",
           "position": 1,
@@ -235142,6 +235183,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -235156,7 +235198,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "4.90",
+          "price": "3.40",
           "grams": 0,
           "compare_at_price": "4.90",
           "position": 1,
@@ -235207,6 +235249,7 @@
       "tags": [
         "AnimagiC2026",
         "Online",
+        "sale-dezember-2026",
         "warenpost"
       ],
       "variants": [
@@ -235221,7 +235264,7 @@
           "taxable": true,
           "featured_image": null,
           "available": true,
-          "price": "9.90",
+          "price": "6.90",
           "grams": 150,
           "compare_at_price": "9.90",
           "position": 1,
