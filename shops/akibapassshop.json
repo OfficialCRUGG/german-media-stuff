@@ -229477,7 +229477,6 @@
       "product_type": "",
       "tags": [
         "Clearfiles",
-        "Flow:ArtikelstatusAktiv",
         "Online"
       ],
       "variants": [
@@ -229491,7 +229490,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "12.90",
           "grams": 90,
           "compare_at_price": "12.90",
