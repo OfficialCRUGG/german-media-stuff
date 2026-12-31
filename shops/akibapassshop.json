@@ -104946,7 +104946,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "9.90",
           "grams": 250,
           "compare_at_price": "14.90",
@@ -158035,7 +158035,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "44.90",
           "grams": 237,
           "compare_at_price": "44.90",
@@ -160407,7 +160407,6 @@
       "vendor": "Crunchyroll",
       "product_type": "",
       "tags": [
-        "Flow:ArtikelstatusAktiv",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -160421,7 +160420,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "44.90",
           "grams": 240,
           "compare_at_price": "44.90",
@@ -208194,9 +208193,7 @@
       "created_at": "2026-08-06T10:27:43+02:00",
       "vendor": "Crunchyroll",
       "product_type": "",
-      "tags": [
-        "Flow:ArtikelstatusAktiv"
-      ],
+      "tags": [],
       "variants": [
         {
           "id": 58377382789384,
@@ -208208,7 +208205,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "69.90",
           "grams": 348,
           "compare_at_price": "69.00",
@@ -209910,7 +209907,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "24.90",
           "grams": 0,
           "compare_at_price": "17.90",
