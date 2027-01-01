@@ -182727,7 +182727,6 @@
       "vendor": "peppermint anime",
       "product_type": "",
       "tags": [
-        "Badge:Vorbestellen",
         "Flow:Releaseplan-Anime"
       ],
       "variants": [
@@ -190367,7 +190366,8 @@
       "vendor": "Sakami Merchandise",
       "product_type": "",
       "tags": [
-        "Flow:Releaseplan-Merch"
+        "Flow:Releaseplan-Merch",
+        "Flow:XentralRestmengeOffen"
       ],
       "variants": [
         {
@@ -190380,7 +190380,7 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "16.90",
           "grams": 0,
           "compare_at_price": "18.90",
